@@ -4,12 +4,12 @@ En ella se encontrará la información relacionada con el proyecto que conllevar
 
 ## ¿Quiénes somos?
 
-Yolanda Ayuso Agúndez (Rol de Representante)
-Raúl Gonzalez Velazquez 
-Laura Fernandez del moral Garcia Consuegra
-Enrique Albalate Prieto (Rol de Secretario)
-Álvaro García Caballero
-Javier González García
+* Yolanda Ayuso Agúndez (Rol de Representante)
+* Raúl Gonzalez Velazquez 
+* Laura Fernandez del moral Garcia Consuegra
+* Enrique Albalate Prieto (Rol de Secretario)
+* Álvaro García Caballero
+* Javier González García
 
 Nuestro proyecto se desarrollará para ser evaluado por el cliente y jefe,a su vez, Ismael Caballero Muñoz-Reja
 
