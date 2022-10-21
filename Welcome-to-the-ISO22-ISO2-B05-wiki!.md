@@ -11,7 +11,7 @@ En ella se encontrará la información relacionada con el proyecto que conllevar
 * Álvaro García Caballero
 * Javier González García
 
-Nuestro proyecto se desarrollará para ser evaluado por el cliente y jefe,a su vez, Ismael Caballero Muñoz-Reja.
+Nuestro proyecto se desarrollará para ser evaluado por el cliente y ,a su vez, jefe Ismael Caballero Muñoz-Reja.
 Dicho proyecto será entregado con fecha estimada Enero 2023
 
 
