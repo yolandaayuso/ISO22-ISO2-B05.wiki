@@ -6,4 +6,6 @@ Por último, tras leer el enunciado y consultar al profesor, hemos llegado a la 
 * La versión para los propios peregrinos 
 * Una tercera versión para los dueños de los negocios 
 * Por último, el servidor
+
+
 Se planificó que para la próxima reunión, haber creado parejas de trabajo en el grupo con el objetivo de trabajar conjuntamnete en la realización de 2 casos de usos.
