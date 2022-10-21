@@ -1,6 +1,6 @@
 
 Esta es la wiki oficial de nuestro grupo (ISO-B05). 
-En ella se encontrará la información relacionada con el proyecto que conllevará el desarrollo de un software, llamado #Pilgrimfy. La aplicación consiste en simular la interacción de los pregrinos que realicen el camino de Santiago con los respectivos dueños de los distintos negocios que les pueden ofrecer recursos específicos.
+En ella se encontrará la información relacionada con el proyecto que conllevará el desarrollo de un software, llamado **Pilgrimfy**. La aplicación consiste en simular la interacción de los pregrinos que realicen el camino de Santiago con los respectivos dueños de los distintos negocios que les pueden ofrecer recursos específicos.
 
 ## ¿Quiénes somos?
 
