@@ -30,7 +30,7 @@ Se determinó que las parejas y los roles respectivamente serían:
 
 ~ Equipo 2: Álvaro y Enrique -\> Análisis y diseño. Con coste 35 euros/persona.
 
-~ Equipo 3: Laura y JAvier -\> Implementación. Con coste 32 euros/persona.
+~ Equipo 3: Laura y Javier -\> Implementación. Con coste 32 euros/persona.
 
 * Decidir el tipo de sistema que vamos a crear.
 
