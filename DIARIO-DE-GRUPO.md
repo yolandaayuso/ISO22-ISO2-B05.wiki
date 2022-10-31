@@ -60,7 +60,7 @@ Barajamos las diversas posibilidades de aplicaciones externas que deberíamos po
 
 La organización de tareas quedó tal que:
 
-Equipo 1: Raúl y Yolanda: detallarían 2 casos de uso (notificado en el siguiente issu), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los peregrinos (notificada en ), y tras tener la tabla general, puesta en común por todos, deben sacar una conclusión (issue).
+Equipo 1: Raúl y Yolanda: detallarían 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/1#issue-1430256526)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los peregrinos (notificada en ), y tras tener la tabla general, puesta en común por todos, deben sacar una conclusión (issue).
 
 Equipo 2: Enrique y Álvaro: detallarían 2 casos de uso (notificado en el siguiente issu), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los usuarios de la aplicación y para el servidor (notificada en ), y tras tener la tabla general, puesta en común por todos, deben realizar el calendario(issue).
 
