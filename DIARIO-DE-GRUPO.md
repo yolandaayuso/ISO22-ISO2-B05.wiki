@@ -60,11 +60,11 @@ Barajamos las diversas posibilidades de aplicaciones externas que deberíamos po
 
 La organización de tareas quedó tal que:
 
-Equipo 1: Raúl y Yolanda: detallarían 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/1#issue-1430256526)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los peregrinos (notificada en ), y tras tener la tabla general, puesta en común por todos, deben sacar una conclusión (issue).
+Equipo 1: Raúl y Yolanda: detallarían 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/1#issue-1430256526)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los peregrinos ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/2#issue-1430261874) ), y tras tener la tabla general, puesta en común por todos, deben sacar una conclusión ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/3#issue-1430263913)).
 
-Equipo 2: Enrique y Álvaro: detallarían 2 casos de uso (notificado en el siguiente issu), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los usuarios de la aplicación y para el servidor (notificada en ), y tras tener la tabla general, puesta en común por todos, deben realizar el calendario(issue).
+Equipo 2: Enrique y Álvaro: detallarían 2 casos de uso (notificado en el siguiente issu), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los usuarios de la aplicación y para el servidor ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/5#issue-1430268859) ), y tras tener la tabla general, puesta en común por todos, deben realizar el calendario([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/6#issue-1430270460)).
 
-Equipo 3: Laura y Javier: detallarían 2 casos de uso (notificado en el siguiente issu), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los dueños de los negocios (notificada en ), y tras tener la tabla general, puesta en común por todos, deben estimar el coste total (issue).
+Equipo 3: Laura y Javier: detallarían 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/7#issue-1430272015)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los dueños de los negocios ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/8#issue-1430273280) ), y tras tener la tabla general, puesta en común por todos, deben estimar el coste total ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/9#issue-1430274895)).
 
 Hicimos una estimación de tiempo que nos llevaría a cabo y se decidió, que para el Viernes 04/11/2022 la fase incial ya tendría que estar finalizada.
 
