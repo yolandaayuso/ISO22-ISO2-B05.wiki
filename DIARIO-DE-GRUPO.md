@@ -22,7 +22,7 @@ Se planificó que para la próxima reunión, haber creado **parejas** de trabajo
 >6. Repartir tareas y estimar fecha.
 
 
-*  ## Hacer parejas para cumplir con los roles necesarios. 
+## Hacer parejas para cumplir con los roles necesarios. 
 
 Se determinó que las parejas y sus especialidades, respectivamente, serían:
 
@@ -32,13 +32,13 @@ Se determinó que las parejas y sus especialidades, respectivamente, serían:
 
 ~ Equipo 3: Laura y Javier -\> Implementación. Con coste 32 euros/hora cada uno.
 
-* ## Decidir el tipo de sistema que vamos a crear.
+## Decidir el tipo de sistema que vamos a crear.
 
 Tras un debate en el que todos pusimos de manifiesto cuál había sido la interpretación personal del enunciado, decidimos que nuestro proyecto se basará en 4 programas (uno para los peregrinos, otro para los dueños de los negocios, otro para los desarrolladores de la aplicación y un último, para el servidor).
 
 Se deliberó a continuación que la naturaleza del sistema a desarrollar sería la de una aplicación cliente-servidor.
 
-* ## Definir los requisitos funcionales y los casos de uso.
+## Definir los requisitos funcionales y los casos de uso.
 
 A la hora de tratar este tema, nos encontramos con una pregunta común, la cuál compartiremos con Ismael el próximo día. ESta consistía la duda sobre si los casos de uso seleccionados para el trabajo debían ser comunes a los 4 programas o no.
 
@@ -48,15 +48,15 @@ Obtuvimos la conclusión, de que lo mejor sería captar requisitos que abarcaran
 
 Por último, establecimos la prioridad que daríamos a nuestros casos de uso.
 
-* ## Organizar las iteraciones según lo definido. 
+## Organizar las iteraciones según lo definido. 
 
 Se estipuló que haríamos 1 iteración por cada caso de uso y que usaríamos solapamiento.
 
-* ## Estimar si habrá algún coste extra. 
+## Estimar si habrá algún coste extra. 
 
 Barajamos las diversas posibilidades de aplicaciones externas que deberíamos poner en uso para nuestra aplicación, y viendo como referencia, en dicha reunión, otras aplicaciones similares a lo que debíamos realizar, decidimos que tendríamos como coste extra la licencia por uso de una aplicación de mapas específicos que ibamos a emplear en nuestro pyoecto.
 
-* ## Repartir tareas y estimar fecha.
+## Repartir tareas y estimar fecha.
 
 La organización de tareas quedó tal que:
 
