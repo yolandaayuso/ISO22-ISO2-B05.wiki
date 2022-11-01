@@ -24,27 +24,27 @@ Se planificó que para la próxima reunión, haber creado **parejas** de trabajo
 
 *  **Hacer parejas para cumplir con los roles necesarios**. 
 
-Se determinó que las parejas y los roles respectivamente serían:
+Se determinó que las parejas y sus especialidades, respectivamente, serían:
 
-~ Equipo 1: Yolanda y Raúl -\> Requisitos y testing. Con coste 30 euros/persona.
+~ Equipo 1: Yolanda y Raúl -\> Requisitos y testing. Con coste 30 euros/hora cada uno.
 
-~ Equipo 2: Álvaro y Enrique -\> Análisis y diseño. Con coste 35 euros/persona.
+~ Equipo 2: Álvaro y Enrique -\> Análisis y diseño. Con coste 35 euros/hora cada uno.
 
-~ Equipo 3: Laura y Javier -\> Implementación. Con coste 32 euros/persona.
+~ Equipo 3: Laura y Javier -\> Implementación. Con coste 32 euros/hora cada uno.
 
 * **Decidir el tipo de sistema que vamos a crear**.
 
-Tras un diálogo en el que todos compartimos cuál había sido la conclusión personal del enunciado, decidimos que nuestro programa se desarrollará en torno a 4 programas (uno para los peregrinos, otro para los dueños de los negocios, otro para los desarrolladores de la aplicación y un útlimo, para el servidor).
+Tras un debate en el que todos pusimos de manifiesto cuál había sido la interpretación personal del enunciado, decidimos que nuestro proyecto se basará en 4 programas (uno para los peregrinos, otro para los dueños de los negocios, otro para los desarrolladores de la aplicación y un último, para el servidor).
 
-Se deliberó a continuación que el tipo de sistema que ibamos a desarrollar era una aplicación cliente-servidor.
+Se deliberó a continuación que la naturaleza del sistema a desarrollar sería la de una aplicación cliente-servidor.
 
 * **Definir los requisitos funcionales y los casos de uso**.
 
-Ante este apartado, nos encontramos con una duda común, la cuál compartiremos con Ismael el próximo día. Ello es, que si los casos de uso debían ser común a los 4 programas.
+A la hora de tratar este tema, nos encontramos con una pregunta común, la cuál compartiremos con Ismael el próximo día. ESta consistía la duda sobre si los casos de uso seleccionados para el trabajo debían ser comunes a los 4 programas o no.
 
-Ante ello decidimos definir algunos que compartían los 4 programas y otros que solo compartían 2 programas o incluso solo cumplía uno.
+Ante ello decidimos eegir algunos que compartían los 4 programas y otros que solo afectaban a 2 programas o incluso uno único.
 
-Sacamos la conclusión, de que lo mejor sería captar requisitos que abarcaran varias funcionalidades y así poder asociarlo a un sólo caso de uso.
+Obtuvimos la conclusión, de que lo mejor sería captar requisitos que abarcaran varias funcionalidades y así poder asociarlo a un sólo caso de uso.
 
 Por último, establecimos la prioridad que daríamos a nuestros casos de uso.
 
@@ -60,12 +60,12 @@ Barajamos las diversas posibilidades de aplicaciones externas que deberíamos po
 
 La organización de tareas quedó tal que:
 
-Equipo 1: Raúl y Yolanda: detallarían 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/1#issue-1430256526)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los peregrinos ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/2#issue-1430261874) ), y tras tener la tabla general, puesta en común por todos, deben sacar una conclusión ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/3#issue-1430263913)).
+Equipo 1: Raúl y Yolanda: detallarían las funcionalidades que agrupan y planificación temporal de 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/1#issue-1430256526)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los peregrinos ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/2#issue-1430261874) ), y tras contar con todo el trabajo de la iteración inicial, deben sacar una conclusión ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/3#issue-1430263913)).
 
-Equipo 2: Enrique y Álvaro: detallarían 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/4#issue-1430267627)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los usuarios de la aplicación y para el servidor ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/5#issue-1430268859) ), y tras tener la tabla general, puesta en común por todos, deben realizar el calendario([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/6#issue-1430270460)).
+Equipo 2: Enrique y Álvaro: detallarían las funcionalidades que agrupan y planificación temporal de 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/4#issue-1430267627)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los usuarios de la aplicación y  del servidor ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/5#issue-1430268859) ), y tras contar con las planificaciones temporales de todos los casos de uso, deben realizar el calendario de finalizaciones de todas las fases de cada caso de uso junto con las iteraciones del proyecto([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/6#issue-1430270460)).
 
-Equipo 3: Laura y Javier: detallarían 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/7#issue-1430272015)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los dueños de los negocios ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/8#issue-1430273280) ), y tras tener la tabla general, puesta en común por todos, deben estimar el coste total ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/9#issue-1430274895)).
+Equipo 3: Laura y Javier: detallarían las funcionalidades que agrupan y planificación temporal de 2 casos de uso ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/7#issue-1430272015)), desarrollar el diagrama de caso de uso en Visual Paradigm del programa para los dueños de los negocios ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/8#issue-1430273280) ), y tras contar con la planificación temporal general de todo el proyecto, deben estimar el coste total ([issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/9#issue-1430274895)).
 
-Hicimos una estimación de tiempo que nos llevaría a cabo y se decidió, que para el Viernes 04/11/2022 la fase incial ya tendría que estar finalizada.
+Hicimos una estimación de tiempo que nos llevaría lo hablado sobre la iteración inicial y se decidió, que para el Viernes 04/11/2022 ella debía quedar finalizada.
 
 En esta reunión asistieron todos los integrantes del grupo y no surgió ningún imprevisto.
