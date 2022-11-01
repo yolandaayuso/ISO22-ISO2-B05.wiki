@@ -32,7 +32,7 @@ Se determinó que las parejas y sus especialidades, respectivamente, serían:
 
 ~ Equipo 3: Laura y Javier -\> Implementación. Con coste 32 euros/hora cada uno.
 
-* **Decidir el tipo de sistema que vamos a crear**.
+* ## Decidir el tipo de sistema que vamos a crear.
 
 Tras un debate en el que todos pusimos de manifiesto cuál había sido la interpretación personal del enunciado, decidimos que nuestro proyecto se basará en 4 programas (uno para los peregrinos, otro para los dueños de los negocios, otro para los desarrolladores de la aplicación y un último, para el servidor).
 
