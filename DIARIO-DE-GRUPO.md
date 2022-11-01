@@ -40,11 +40,9 @@ Se deliberó a continuación que la naturaleza del sistema a desarrollar sería 
 
 ## -\> Definir los requisitos funcionales y los casos de uso.
 
-A la hora de tratar este tema, nos encontramos con una pregunta común, la cuál compartiremos con Ismael el próximo día. ESta consistía la duda sobre si los casos de uso seleccionados para el trabajo debían ser comunes a los 4 programas o no.
+A la hora de tratar este tema, nos encontramos con una pregunta común, la cuál compartiremos con Ismael el próximo día. ESta consistía la duda sobre si los casos de uso seleccionados para el trabajo debían ser comunes a los 4 programas o no. Ante ello decidimos elegir algunos que compartían los 4 programas y otros que solo afectaban a 2 programas o incluso uno único.
 
-Ante ello decidimos eegir algunos que compartían los 4 programas y otros que solo afectaban a 2 programas o incluso uno único.
-
-Obtuvimos la conclusión, de que lo mejor sería captar requisitos que abarcaran varias funcionalidades y así poder asociarlo a un sólo caso de uso.
+Además, llegamos a la conclusión de que lo mejor (y más simple) sería mapear cada requisito funcional en un sólo caso de uso.
 
 Por último, establecimos la prioridad que daríamos a nuestros casos de uso.
 
