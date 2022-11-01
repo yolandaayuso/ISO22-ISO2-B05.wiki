@@ -22,7 +22,7 @@ Se planificó que para la próxima reunión, haber creado **parejas** de trabajo
 >6. Repartir tareas y estimar fecha.
 
 
-*  **Hacer parejas para cumplir con los roles necesarios**. 
+*  ## Hacer parejas para cumplir con los roles necesarios. 
 
 Se determinó que las parejas y sus especialidades, respectivamente, serían:
 
