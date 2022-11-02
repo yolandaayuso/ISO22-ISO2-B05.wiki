@@ -72,8 +72,9 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 
 ### DIAGRAMA DE CASOS DE USO 
 
-﻿![](imagenes_IT0/Aspose.Words.2a3b49b9-d7a2-4c3c-883a-a8c356602a3c.001.jpeg)
+﻿![](Aspose.Words.2a3b49b9-d7a2-4c3c-883a-a8c356602a3c.001.jpeg)
 
+![Diagrama_peregrinos](https://user-images.githubusercontent.com/114437997/199559100-7afb731c-fd4a-4a06-89d9-7996875e93d9.png)
 
 
 
