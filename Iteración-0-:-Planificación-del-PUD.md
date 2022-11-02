@@ -72,7 +72,7 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 
 ### DIAGRAMA DE CASOS DE USO 
 
-
+﻿![](imagenes_IT0/Diagrama_peregrinos.jpg)
 
 
 
