@@ -72,9 +72,19 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 
 ### DIAGRAMA DE CASOS DE USO 
 
-﻿![](Aspose.Words.2a3b49b9-d7a2-4c3c-883a-a8c356602a3c.001.jpeg)
-
+# DIAGRAMA PROGRAMA PEREGRINOS
 ![Diagrama_peregrinos](https://user-images.githubusercontent.com/114437997/199559100-7afb731c-fd4a-4a06-89d9-7996875e93d9.png)
+
+
+### ESTIMACIÓN DE TIEMPOS
+
+ 
+|**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|FR 1|CDU1|Login|1|3|5|7|10|2|
+|FR 2|CDU2|Información de rutas|2|3|6|9|12|4|
+|FR 3|CDU3|Comunicación con otros usuarios|2|2|4|6|14|6|
+|FR 4|CDU4|Hacer ofertas|2|9|8|5|4|3|
 
 
 
