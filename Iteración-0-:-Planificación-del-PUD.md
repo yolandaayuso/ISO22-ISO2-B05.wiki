@@ -73,10 +73,6 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 
 ### DIAGRAMA DE CASOS DE USO 
 
-# DIAGRAMA PROGRAMA PEREGRINOS
-![Diagrama_peregrinos](https://user-images.githubusercontent.com/72313586/199819493-452550b4-3f51-4bf4-9ed0-aabfba555b76.png)
-
-
 ### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS PEREGRINOS
 
  
@@ -86,6 +82,9 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 |FR 2|CDU2|Acceder información rutas|2|3|6|9|12|4|
 |FR 3|CDU3|Dejar comentario|2|2|4|6|14|6|
 |FR 6|CDU6|Proponer punto de interés|3|9|8|5|4|3|
+
+![Diagrama_peregrinos](https://user-images.githubusercontent.com/72313586/199819493-452550b4-3f51-4bf4-9ed0-aabfba555b76.png)
+
 
 
 ### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS DUEÑOS DE LA APLICACIÓN
