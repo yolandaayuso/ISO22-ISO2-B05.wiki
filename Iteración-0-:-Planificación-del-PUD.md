@@ -43,7 +43,7 @@ Sólo para los dueños de la aplicación:
 
 ### CASOS DE USO E ITERACIONES
 
-Según lo decido en la segunda reunión, asignamos un caso de uso a una iteración, simplemente por simplicidad. Además, decidimos realizar solapamiento, ya que estimamos que así la estimación temporal de nuestro proyecto sería menor.
+Según lo decido en la segunda reunión, asignamos un caso de uso a una iteración, por mantener cierta simplicidad. Además, decidimos realizar solapamiento, ya que estimamos que así la estimación temporal de nuestro proyecto sería menor.
 
 * CDU 1: "Realizar login": Se debe poder acceder mediante el uso de credenciales (nombre de usuario y contraseña) a una cuenta asociada dentro de la aplicación. Gracias a ella podrán disfrutarse de las posibilidades de Pilgrimfy.
 
@@ -87,6 +87,21 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 |FR 3|CDU3|Dejar comentario|2|2|4|6|14|6|
 |FR 6|CDU6|Proponer punto de interés|3|9|8|5|4|3|
 
+
+### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS DUEÑOS DE LA APLICACIÓN
+
+
+|**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
+|:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|FR 1|CDU1|Realizar login|1|4|3|4|3|2|
+|FR 3|CDU3|Dejar comentario|2|8|7|6|11|9|
+|FR 5|CDU5|Comprobar número peregrinos aplicación|2|2|2|1|1|3|
+
+
+![CDUs dueños aplicacion](https://user-images.githubusercontent.com/114253298/199776578-f31dd24d-06c0-418f-9632-1357f540458c.png)
+
+
+
 ### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DEL SERVIDOR
 
 
@@ -99,18 +114,5 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 |FR 5|CDU5|Comprobar número peregrinos aplicación|2|5|3|1|7|13|
 |FR 6|CDU6|Proponer punto de interés|3|9|8|5|4|3|
 
-
-### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS DUEÑOS DE LA APLICACIÓN
-
-
-|**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
-|:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-|FR 1|CDU1|Realizar login|1|4|3|4|3|2|
-|FR 3|CDU3|Dejar comentario|2|8|7|6|11|9|
-|FR 5|CDU5|Comprobar número peregrinos aplicación|2|2|2|1|1|3|
-
-
-
-
-
+![CDUs servidor](https://user-images.githubusercontent.com/114253298/199776607-23407262-a583-4d27-b21f-b33bd7352fb5.png)
 
