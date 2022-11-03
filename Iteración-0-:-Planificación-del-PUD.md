@@ -47,17 +47,16 @@ Según lo decido en la segunda reunión, asignamos un caso de uso a una iteraci�
 
 * CDU 1: Login: Se debe poder acceder mediante el uso de credenciales (nombre de usuario y contraseña) a una cuenta asociada dentro de la aplicación. Gracias a ella podrán disfrutarse de las posibilidades de Pilgrimfy.
 
-* CDU 2: Comunicación entre usuarios: Este caso de uso, trata de crear un feedback entre los distintos usuarios pertenecientes a nuestro proyecto final. Así pues, los peregrinos podrán hacer reseñas de los negocios,los dueños de los negocios, podrán responder a esas reseñas y los gerentes de la aplicación controlarán que no haya comentarios ofensivos.
+* CDU 2: Información de las rutas: Cualquier persona que esté realizando el camino de Santiago podrá acceder a toda la información que contengan las bases de datos de la aplicación sobre diferentes rutas que pueden tomar. Esto incluirá distancia, negocios situados de paso y cualquier otro dato relevante.
 
-* CDU 3. Proponer puntos de interés :
+* CDU 3. Comunicación entre usuarios: Este caso de uso, trata de crear un feedback entre los distintos usuarios pertenecientes a nuestro proyecto final. Así pues, los peregrinos podrán hacer reseñas de los negocios,los dueños de los negocios, podrán responder a esas reseñas y los dueñosde la aplicación controlarán que no haya comentarios ofensivos.
 
-* CDU 4. Acceder a la información de las rutas: Cualquier persona que esté realizando el camino de Santiago podrá acceder a toda la información que contengan las bases de datos de la aplicación sobre diferentes rutas que pueden tomar. Esto incluirá distancia, negocios situados de paso y cualquier otro dato relevante.
+* CDU 4. Hacer ofertas : Este caso de uso, propio del programa de los dueños de los negocios, puedan realizar una serie de ofertas referentes a su negocio cuando un peregrino demuestre que es usuario común de Pilgrimfy.
 
-* CDU 5. Hacer ofertas : Este caso de uso, propio del programa de los dueños de los negocios, puedan realizar una serie de ofertas referentes a su negocio cuando un peregrino demuestre que es usuario común de Pilgrimfy.
+* CDU 5. Acceder al número de peregrinos que han usado y usan la aplicación:
+* CDU 6.  Proponer puntos de interés :
 
-* CDU 6. Acceder al número de peregrinos que han usado y usan la aplicación:
-
-El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él), los CDU2,CDU4,CDU5,CDU6 tienen prioridad 2, y encontramos con prioridad 3 al CDU3 ya que depende del CDU4
+El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él), los CDU2,CDU3,CDU5 tienen prioridad 2, y encontramos con prioridad 3 al CDU6 ya que depende del CDU2 y  el CDU4 depende del CDU3 
 
 TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 
