@@ -116,3 +116,13 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 
 ![CDUs servidor](https://user-images.githubusercontent.com/114253298/199776607-23407262-a583-4d27-b21f-b33bd7352fb5.png)
 
+### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS DUEÑOS DE NEGOCIOS
+
+
+|**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
+|:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|FR 3|CDU3|Dejar comentario|2|5|6|7|5|4|
+|FR 4|CDU4|Crear oferta|2|6|8|4|7|1|
+
+![CDUs servidor](https://user-images.githubusercontent.com/114253298/199776607-23407262-a583-4d27-b21f-b33bd7352fb5.png)
+
