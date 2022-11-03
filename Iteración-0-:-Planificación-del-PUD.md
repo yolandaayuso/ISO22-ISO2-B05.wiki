@@ -45,12 +45,13 @@ Sólo para los dueños de la aplicación:
 
 Según lo decido en la segunda reunión, asignamos un caso de uso a una iteración, simplemente por simplicidad. Además, decidimos realizar solapamiento, ya que estimamos que así la estimación temporal de nuestro proyecto sería menor.
 
-* CDU 1: Login:
+* CDU 1: Login: Se debe poder acceder mediante el uso de credenciales (nombre de usuario y contraseña) a una cuenta asociada dentro de la aplicación. Gracias a ella podrán disfrutarse de las posibilidades de Pilgrimfy.
 
 * CDU 2: Comunicación entre usuarios: Este caso de uso, trata de crear un feedback entre los distintos usuarios pertenecientes a nuestro proyecto final. Así pues, los peregrinos podrán hacer reseñas de los negocios,los dueños de los negocios, podrán responder a esas reseñas y los gerentes de la aplicación controlarán que no haya comentarios ofensivos.
 
 * CDU 3. Proponer puntos de interés :
-* CDU 4. Acceder a la información de las rutas:
+
+* CDU 4. Acceder a la información de las rutas: Cualquier persona que esté realizando el camino de Santiago podrá acceder a toda la información que contengan las bases de datos de la aplicación sobre diferentes rutas que pueden tomar. Esto incluirá distancia, negocios situados de paso y cualquier otro dato relevante.
 
 * CDU 5. Hacer ofertas : Este caso de uso, propio del programa de los dueños de los negocios, puedan realizar una serie de ofertas referentes a su negocio cuando un peregrino demuestre que es usuario común de Pilgrimfy.
 
@@ -76,7 +77,7 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 ![Diagrama_peregrinos](https://user-images.githubusercontent.com/114437997/199559100-7afb731c-fd4a-4a06-89d9-7996875e93d9.png)
 
 
-### ESTIMACIÓN DE TIEMPOS
+### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS PEREGRINOS
 
  
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
@@ -85,6 +86,28 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 |FR 2|CDU2|Información de rutas|2|3|6|9|12|4|
 |FR 3|CDU3|Comunicación con otros usuarios|2|2|4|6|14|6|
 |FR 4|CDU4|Hacer ofertas|2|9|8|5|4|3|
+
+### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DEL SERVIDOR
+
+
+|**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
+|:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|FR 1|CDU1|Login|1|2|4|6|7|2|
+|FR 2|CDU2|Información de rutas|2|4|6|8|13|3|
+|FR 3|CDU3|Comunicación con otros usuarios|2|3|5|5|10|7|
+|FR 4|CDU4|Hacer ofertas|3|6|8|4|7|1|
+|FR 5|CDU5|Nª peregrinos que usan/han usado la app|2|5|3|1|7|13|
+|FR 6|CDU6|Proponer puntos de interés|3|9|8|5|4|3|
+
+
+### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS DUEÑOS DE LA APLICACIÓN
+
+
+|**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
+|:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|FR 1|CDU1|Login|1|4|3|4|3|2|
+|FR 3|CDU3|Comunicación con otros usuarios|2|8|7|6|11|9|
+|FR 5|CDU5|Nª peregrinos que usan/han usado la app|2|2|2|1|1|3|
 
 
 
