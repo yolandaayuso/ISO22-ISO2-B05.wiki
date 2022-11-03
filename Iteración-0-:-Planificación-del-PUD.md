@@ -120,6 +120,7 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
 |:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|FR 1|CDU1|Realizar login|1|2|5|6|6|3|
 |FR 3|CDU3|Dejar comentario|2|5|6|7|5|4|
 |FR 4|CDU4|Crear oferta|2|7|3|6|5|4|
 
