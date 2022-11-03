@@ -124,5 +124,6 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 |FR 3|CDU3|Dejar comentario|2|5|6|7|5|4|
 |FR 4|CDU4|Crear oferta|2|7|3|6|5|4|
 
-![CDUs servidor](https://user-images.githubusercontent.com/114253298/199776607-23407262-a583-4d27-b21f-b33bd7352fb5.png)
 
+
+![image](https://user-images.githubusercontent.com/92792838/199824068-4577968f-efea-42cf-9291-1e37cb33ba26.png)
