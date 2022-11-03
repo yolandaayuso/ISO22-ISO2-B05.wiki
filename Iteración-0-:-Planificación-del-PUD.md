@@ -74,7 +74,7 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 ### DIAGRAMA DE CASOS DE USO 
 
 # DIAGRAMA PROGRAMA PEREGRINOS
-![Diagrama_peregrinos](https://user-images.githubusercontent.com/114437997/199559100-7afb731c-fd4a-4a06-89d9-7996875e93d9.png)
+![Diagrama_peregrinos](https://user-images.githubusercontent.com/72313586/199819493-452550b4-3f51-4bf4-9ed0-aabfba555b76.png)
 
 
 ### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS PEREGRINOS
