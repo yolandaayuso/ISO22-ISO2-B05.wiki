@@ -64,7 +64,7 @@ TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
 |**FR**|**CDU**|**ITERACIÓN**|**PRIORIDAD**|**DEFINICIÓN**|
 | :-: | :-: | :-: | :-: | :-: |
 |FR 1|CDU1|1|1|Realizar login|
-|FR 2|CDU2|2|2|Información de rutas|
+|FR 2|CDU2|2|2|Acceder información de rutas|
 |FR 3|CDU3|3|2|Dejar comentario|
 |FR 4|CDU4|4|2|Crear oferta|
 |FR 5|CDU5|5|2|Comprobar número peregrinos aplicación|
