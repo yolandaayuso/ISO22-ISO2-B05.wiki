@@ -13,8 +13,8 @@ El equipo está formado por 6 personas, y aunque todos hemos adquirido a lo larg
 Por tanto el equipo se subdivide en grupos 2 y así habrá dos puntos de vista diferentes a la hora de tomar visión sobre el proyecto.
 Los equipos son:
 
-1. Yolanda Ayuso y Raúl González --> Requisitos y testing. Con coste 30 euros/hora cada uno.
-2. Enrique Albalate y Álvaro García --> Análisis y diseño. Con coste 35 euros/hora cada uno.
+1. Yolanda Ayuso y Raúl González --> Requisitos y Diseño. Con coste 30 euros/hora cada uno.
+2. Enrique Albalate y Álvaro García --> Análisis y Testing. Con coste 35 euros/hora cada uno.
 3. Laura Fernández del moral y Javier González --> Implementación. Con coste 32 euros/hora cada uno.
 
 
