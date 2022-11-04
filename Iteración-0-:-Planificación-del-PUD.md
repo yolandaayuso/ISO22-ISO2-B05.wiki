@@ -106,7 +106,7 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
 |:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-|FR 1|CDU1|Realizar login|1|2|5|6|6|3|
+|FR 1|CDU1|Realizar login|1|2|6|6|6|3|
 |FR 2|CDU2|Dejar comentario|2|5|6|7|5|4|
 |FR 5|CDU5|Crear oferta|2|7|3|6|5|4|
 
@@ -135,7 +135,7 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
 |:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-|FR 1|CDU1|Realizar login|1|11|17|23|26|9|
+|FR 1|CDU1|Realizar login|1|11|18|23|26|9|
 |FR 2|CDU2|Dejar comentario|2|18|22|24|40|26|
 |FR 3|CDU3|Acceder información rutas|2|7|12|17|25|7|
 |FR 4|CDU4|Proponer punto de interés|3|18|16|10|8|6|
