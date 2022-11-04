@@ -14,7 +14,7 @@ Por tanto el equipo se subdivide en grupos 2 y así habrá dos puntos de vista d
 Los equipos son:
 
 1. Yolanda Ayuso y Raúl González --> Requisitos y Diseño. Con coste 30 euros/hora cada uno.
-2. Enrique Albalate y Álvaro García --> Análisis y Testing. Con coste 35 euros/hora cada uno.
+2. Enrique Albalate y Álvaro García --> Análisis y Pruebas. Con coste 35 euros/hora cada uno.
 3. Laura Fernández del moral y Javier González --> Implementación. Con coste 32 euros/hora cada uno.
 
 
@@ -71,8 +71,6 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 |FR 6|CDU6|5|2|Comprobar número peregrinos aplicación|
 
 
-
-### DIAGRAMA DE CASOS DE USO 
 
 ### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS PEREGRINOS
 
