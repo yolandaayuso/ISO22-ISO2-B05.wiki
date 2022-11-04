@@ -65,10 +65,10 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 | :-: | :-: | :-: | :-: | :-: |
 |FR 1|CDU1|1|1|Realizar login|
 |FR 2|CDU2|2|2|Dejar comentario|
-|FR 3|CDU2|3|2|Acceder información de rutas|
-|FR 4|CDU6|4|3|Proponer punto de interés|
-|FR 5|CDU5|5|2|Crear oferta|
-|FR 6|CDU6|6|2|Comprobar número peregrinos aplicación|
+|FR 3|CDU3|3|2|Acceder información de rutas|
+|FR 4|CDU4|6|3|Proponer punto de interés|
+|FR 5|CDU5|4|2|Crear oferta|
+|FR 6|CDU6|5|2|Comprobar número peregrinos aplicación|
 
 
 
