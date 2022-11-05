@@ -59,7 +59,8 @@ Según lo decido en la segunda reunión, asignamos un caso de uso a una iteraci�
 
 El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él), los CDU2,CDU3,CDU5 y CD6 tienen prioridad 2, y encontramos con prioridad 3 al CDU4 puesto que depende del CDU2.
 
-###TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO :
+
+### TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO CON SU RESPECTIVO DIAGRAMA DE CASO DE USO :
 
 |**FR**|**CDU**|**ITERACIÓN**|**PRIORIDAD**|**DEFINICIÓN**|
 | :-: | :-: | :-: | :-: | :-: |
