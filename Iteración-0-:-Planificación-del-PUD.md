@@ -142,6 +142,6 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 |FR 6|CDU6|Comprobar número peregrinos aplicación|2|7|5|2|8|16|
 
 ## COSTE GENERAL DEL PROYECTO
-|Coste| 4210 euros |
+|Coste|4210 euros|
 
 
