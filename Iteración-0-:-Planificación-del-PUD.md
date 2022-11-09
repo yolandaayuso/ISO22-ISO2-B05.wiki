@@ -73,9 +73,9 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 
 
-### ESTIMACIÓN DE TIEMPOS DEL PROGRAMA DE LOS PEREGRINOS
+### ESTIMACIÓN DE TIEMPOS DE CADA APLICACIÓN JUNTO A SU DIAGRAMA DE CASOS DE USO
 
- 
+ *Aplicación de los peregrinos*
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |FR 1|CDU1|Realizar login|1|3|5|7|10|2|
@@ -87,7 +87,7 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 
 
-### ESTIMACIÓN DE TIEMPOS DE LA APLICACIÓN DE LOS DUEÑOS DE PILGRIMFY
+*Aplicación de los dueños de Pilgrimfy*
 
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
@@ -100,7 +100,7 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 ![CDUs dueños aplicacion](https://user-images.githubusercontent.com/114253298/199776578-f31dd24d-06c0-418f-9632-1357f540458c.png)
 
 
-### ESTIMACIÓN DE TIEMPOS DE LA APLICACIÓN DE LOS DUEÑOS DE NEGOCIOS
+*Aplicación de los dueños de los negocios*
 
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
@@ -113,7 +113,7 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 ![image](https://user-images.githubusercontent.com/92792838/199824068-4577968f-efea-42cf-9291-1e37cb33ba26.png)
 
-### ESTIMACIÓN DE TIEMPOS DE LA APLICACIÓN DEL SERVIDOR
+*Aplicación del servidor*
 
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
@@ -131,6 +131,7 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 ## ESTIMACIÓN DE TIEMPOS GENERAL DEL PROYECTO
 
+La siguiente estimación surge de la agrupación de valores provenientes de las anteriores tablas en función de cada caso de uso y para cada disciplina por la que éste es tratado:
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
 |:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
