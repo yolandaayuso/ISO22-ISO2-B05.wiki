@@ -75,7 +75,9 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 ### ESTIMACIÓN DE TIEMPOS DE CADA APLICACIÓN JUNTO A SU DIAGRAMA DE CASOS DE USO
 
- *Aplicación de los peregrinos*
+
+
+ *APLICACIÓN DE LOS PEREGRINOS*
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |FR 1|CDU1|Realizar login|1|3|5|7|10|2|
@@ -87,7 +89,9 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 
 
-*Aplicación de los dueños de Pilgrimfy*
+
+
+*APLICACIÓN DE LOS DUEÑOS DE PILGRIMFY*
 
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
@@ -100,7 +104,9 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 ![CDUs dueños aplicacion](https://user-images.githubusercontent.com/114253298/199776578-f31dd24d-06c0-418f-9632-1357f540458c.png)
 
 
-*Aplicación de los dueños de los negocios*
+
+
+*APLICACIÓN DE LOS DUEÑOS DE LOS NEGOCIOS*
 
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
@@ -113,7 +119,10 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 ![image](https://user-images.githubusercontent.com/92792838/199824068-4577968f-efea-42cf-9291-1e37cb33ba26.png)
 
-*Aplicación del servidor*
+
+
+
+*APLICACIÓN DEL SERVIDOR*
 
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
