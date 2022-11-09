@@ -67,3 +67,40 @@ Equipo 3: Laura y Javier: detallarían las funcionalidades que agrupan y planifi
 Hicimos una estimación de tiempo que nos llevaría lo hablado sobre la iteración inicial y se decidió, que para el Viernes 04/11/2022 ella debía quedar finalizada.
 
 En esta reunión asistieron todos los integrantes del grupo y no surgió ningún imprevisto.
+
+
+
+
+# REUNIÓN 3: 09/11/2022
+
+> En ella teníamos como objetivo tratar los siguientes puntos: 
+>1. Plan de gestión de la configuración.
+>2. Hablar sobre las clases que determinan el proyecto.
+>3. Repartir tareas y estimar fecha.
+
+
+## -\> Plan de gestión de la configuración.
+En esta reunión, tras un acuerdo de todos los integrantes y haber terminando en clase el tema 2, y habernos introducido Maven en el laboratorio el día 04/11/2022, decidimos que habría que realizar un plan de gestión de la configuración. 
+ * Definición de ramas: Acordamos que hariamos una rama por iteración.
+ * Tratamiento de versiones del sistema y de los archivos conextensión .vpp. , se encargaría de definirlo el 
+   equipo 1
+ * Planificación de releases y su respectivo versionado.
+ 
+## -\>Clases del proyecto.
+Acordamos que nuestro proyecto lo consiturían varias clases. las cuales desarrollariamos en un diagrama de clases, del que se encargaría para la próxima semana el equipo 2.
+
+## -\>Repartir tareas, y fecha estimada.
+ * Subir pdf explicativo del coste económico final del proyecto, añadiendo los costes adiccionales establecidos en la reunión 2 (Equipo 3)
+ * Excel planificación temporal (Equipo 2)
+ * Desarrollo de pdf casos de usos conjunto y definición de requisitos en archivo .vpp 
+ * Ir desarrollando la iteración 1 en base a los roles de cada equipo basándonos en el calendario establecido.
+Se acordó que debería estar terminado para el 16/11/2022, día que hemos propuesto volver a reunirnos.
+
+En esta reunión asistieron todos los integrantes del grupo y no surgió ningún imprevisto.
+
+
+
+
+
+
+
