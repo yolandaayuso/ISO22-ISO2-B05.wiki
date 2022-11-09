@@ -83,17 +83,18 @@ En esta reunión asistieron todos los integrantes del grupo y no surgió ningún
 En esta reunión, tras un acuerdo de todos los integrantes y haber terminando en clase el tema 2, y habernos introducido Maven en el laboratorio el día 04/11/2022, decidimos que habría que realizar un plan de gestión de la configuración. 
  * Definición de ramas: Acordamos que hariamos una rama por iteración.
  * Tratamiento de versiones del sistema y de los archivos conextensión .vpp. , se encargaría de definirlo el 
-   equipo 1
+   equipo 1 [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/13#issue-1442831031)
  * Planificación de releases y su respectivo versionado.
  
 ## -\>Clases del proyecto.
-Acordamos que nuestro proyecto lo consiturían varias clases. las cuales desarrollariamos en un diagrama de clases, del que se encargaría para la próxima semana el equipo 2.
+Acordamos que nuestro proyecto lo consiturían varias clases. las cuales desarrollariamos en un diagrama de clases, del que se encargaría para la próxima semana el equipo 2.[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/14#issue-1442833875)
 
 ## -\>Repartir tareas, y fecha estimada.
- * Subir pdf explicativo del coste económico final del proyecto, añadiendo los costes adiccionales establecidos en la reunión 2 (Equipo 3)
- * Excel planificación temporal (Equipo 2)
- * Desarrollo de pdf casos de usos conjunto y definición de requisitos en archivo .vpp 
+ * Subir pdf explicativo del coste económico final del proyecto, añadiendo los costes adiccionales establecidos en la reunión 2 (Equipo 3)[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/15#issue-1442836260)
+ * Excel planificación temporal (Equipo 2)[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/16#issue-1442838338)
+ * Desarrollo de pdf casos de usos conjunto y definición de requisitos en archivo .vpp (Equipo 1)[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/17#issue-1442840245)
  * Ir desarrollando la iteración 1 en base a los roles de cada equipo basándonos en el calendario establecido.
+
 Se acordó que debería estar terminado para el 16/11/2022, día que hemos propuesto volver a reunirnos.
 
 En esta reunión asistieron todos los integrantes del grupo y no surgió ningún imprevisto.
