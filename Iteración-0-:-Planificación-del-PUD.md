@@ -120,7 +120,7 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 
 
 
-![image](https://user-images.githubusercontent.com/92792838/199824068-4577968f-efea-42cf-9291-1e37cb33ba26.png)
+![image](https://user-images.githubusercontent.com/114437997/201070780-d4b15d98-bf87-43c4-80d3-b0b4a4403d12.png)
 
 
 
