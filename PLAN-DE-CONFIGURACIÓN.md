@@ -39,8 +39,16 @@ Las versiones de los archivos de visual paradigm seguirán según lo acardado en
 
 
 # 2. GESTIÓN DE RAMAS.
-Respecto a las ramas seguiremos un esquema sencillo. Tendremos una rama main, donde será la principal de nuestro proyecto. En ella se hará merge cada vez que acabemos una iteración.De la rama main, surigrán una rama por cada iteración.
+
+Respecto a las ramas seguiremos un esquema sencillo (acordado en la reunión 3).
+Tendremos una rama main, que será la principal de nuestro proyecto. En ella se hará merge cada vez que acabemos una iteración.De la rama main, surigrán una rama por cada iteración.
 Además se creará una rama de testing para  cada iteración.
 
+Por tanto contaremos con: 
+ * Un total de 6 ramas por iteración.
+ * Un total de 6 ramas para el tesitng de cada iteración.
+ * Una rama principal (main) para el desarrollo.
+
+(Queda pendeinte ver en reunión, las ramas beta, alpha )
 
 
