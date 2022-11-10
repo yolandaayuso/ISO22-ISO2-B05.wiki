@@ -160,3 +160,17 @@ La siguiente estimación surge de la agrupación de valores provenientes de las 
 | --- | --- |
 
 
+## CONCLUSIONES 
+# TIEMPO DEL PROYECTO
+La iteración 0 comenzó el día 1/11/2022 y se finalizó el 5/11/2022. 
+Se decidió que empezaría  a desarrolarse el dia 7 de Noviembre de 2022 y tendría fin el 15 de Diciembre
+Según la planificación temporal estimada del proyecto, y atendiendo a nuestros supuestos, tendría una duración total de 225 horas.
+Como se decidió solapar iteraciones, si detallamos las horas que trabaja cada equipo, quedan definidas tal que:
+ * Equipo 1--> 160 horas.
+ * Equipo 2--> 143 horas.
+ * Equipo 3--> 119 horas.
+
+# COSTE DEL PROYECTO 
+El presupuesto total es 
+
+
