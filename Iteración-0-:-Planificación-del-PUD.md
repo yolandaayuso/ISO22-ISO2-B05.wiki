@@ -85,7 +85,8 @@ El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él)
 |FR 3|CDU3|Acceder información rutas|2|3|6|9|12|4|
 |FR 4|CDU4|Proponer punto de interés|3|9|8|5|4|3|
 
-![Diagrama_peregrinos](https://user-images.githubusercontent.com/72313586/201058482-e98f5543-a279-46f2-b8ca-2e72e4052c22.png)
+![Diagrama_peregrinos](https://user-images.githubusercontent.com/72313586/201059141-2bc9b4da-5bdc-417d-a2e1-7506b1edf226.png)
+
 
 
 
