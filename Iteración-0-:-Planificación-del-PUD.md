@@ -39,6 +39,8 @@ Sólo para los dueños de los negocios:
 Sólo para los dueños de la Pilgrimfy:
 * FR6. Acceder al número de peregrinos que han usado y usan la aplicación; y que han quedado por tanto registrados.
 
+![Diagrama de requisitos](https://user-images.githubusercontent.com/72313586/201069429-11e8e0c3-b2bf-4d63-b4b6-8cd3beebc1d1.png)
+
 
 ### CASOS DE USO E ITERACIONES
 
