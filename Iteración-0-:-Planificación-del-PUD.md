@@ -54,7 +54,7 @@ Según lo decido en la segunda reunión, asignamos un caso de uso a una iteraci�
 
 * CDU 5. "Crear oferta" : Este caso de uso, propio del programa de los dueños de los negocios, puedan realizar una serie de ofertas referentes a su negocio cuando un peregrino demuestre que es usuario común de Pilgrimfy.
 
-* CDU 6. "Comprobar número peregrinos aplicación": Se podrá consultar el numero de peregrinos que usan y que han usado la aplicacion, y asi como los peregrinos que han estado satisfechos del camino (con una puntuación de mas de 4 estrellas).
+* CDU 6. "Comprobar número peregrinos aplicación": Este caso de uso, propio del programa de los dueños de la aplicación, podrán consultar el numero de peregrinos que usan y que han usado la aplicación.
 
 
 El CDU1 tendrá prioridad 1 (es decidir, todos los casos de uso dependen de él), los CDU2,CDU3,CDU5 y CD6 tienen prioridad 2, y encontramos con prioridad 3 al CDU4 puesto que depende del CDU2.
