@@ -157,10 +157,8 @@ La siguiente estimación surge de la agrupación de valores provenientes de las 
 
 ## COSTE GENERAL DEL PROYECTO
 |   |**Iteración 1**|**Iteración 2**|
-|:-: | :-: |:-: |
-
-|    |R|A|D|I|P|R|A|D|I|P|R|A|D|I|P|R|A|D|I|P|R|A|D|I|P||R|A|D|I|P|
-|:-: | :-: |:-: |:-: | :-: |:-: |:-: |:-: |:-: | :-: |:-: |:-: |:-: |:-: | :-: |:-: |:-: |:-: |:-: | :-: |:-: |:-: |:-: |:-: | :-: |:-: |
+|---|---------------|---------------|
+|   | R| A | D | I|P| R| A | D | I|P|         
 
 # CONCLUSIONES 
 ### TIEMPO DEL PROYECTO
