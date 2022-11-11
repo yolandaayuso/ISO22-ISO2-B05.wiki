@@ -156,9 +156,8 @@ La siguiente estimación surge de la agrupación de valores provenientes de las 
 |FR 6|CDU6|Comprobar número peregrinos aplicación|2|7|5|2|8|16|
 
 ## COSTE GENERAL DEL PROYECTO
-|   |**Iteración 1**|**Iteración 2**|
-|---|---------------|---------------|
-|   | R| A | D | I|P| R| A | D | I|P|         
+![Captura de pantalla_20221111_161810](https://user-images.githubusercontent.com/92792838/201370332-32279327-9cec-4ade-8dae-33547140197c.png)
+
 
 # CONCLUSIONES 
 ### TIEMPO DEL PROYECTO
