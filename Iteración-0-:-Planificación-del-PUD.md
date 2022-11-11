@@ -156,8 +156,13 @@ La siguiente estimación surge de la agrupación de valores provenientes de las 
 |FR 6|CDU6|Comprobar número peregrinos aplicación|2|7|5|2|8|16|
 
 ## COSTE GENERAL DEL PROYECTO
-![Captura de pantalla_20221111_161810](https://user-images.githubusercontent.com/92792838/201370332-32279327-9cec-4ade-8dae-33547140197c.png)
+![Captura de pantalla_20221111_162647](https://user-images.githubusercontent.com/92792838/201371871-1c194288-d42b-455b-920b-ff64c88b9827.png)
 
+El coste del proyecto se calcula de la siguiente forma:
+El precio por hora de los requisitos y de pruebas es de 30 euros, de analisis y 
+diseño es de 35 euros y de implementación es de 32 euros.
+Por lo que teniendo en cuenta lo anterior sera un total de 13963 euros a lo que se le 
+añadiría un gasto adicional de 400 euros haciendo que el total sea de 14363 euros.
 
 # CONCLUSIONES 
 ### TIEMPO DEL PROYECTO
