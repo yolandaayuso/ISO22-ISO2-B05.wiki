@@ -156,8 +156,9 @@ La siguiente estimación surge de la agrupación de valores provenientes de las 
 |FR 6|CDU6|Comprobar número peregrinos aplicación|2|7|5|2|8|16|
 
 ## COSTE GENERAL DEL PROYECTO
-|Coste|4210 euros|
-| --- | --- |
+|   |**Iteración 1**|**Iteración 2**|
+|:-: | :-: |:-: |
+|    |R|A|D|I|P|R|A|D|I|P|
 
 
 # CONCLUSIONES 
