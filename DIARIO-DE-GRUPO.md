@@ -80,17 +80,17 @@ En esta reunión asistieron todos los integrantes del grupo y no surgió ningún
 
 
 ## -\> Plan de gestión de la configuración.
-En esta reunión, tras un acuerdo de todos los integrantes y haber terminando en clase el tema 2, y habernos introducido Maven en el laboratorio el día 04/11/2022, decidimos que habría que realizar un plan de gestión de la configuración. 
+En esta reunión, tras un acuerdo de todos los integrantes y haber terminado en clase el tema 2, y habernos introducido Maven en el laboratorio el día 04/11/2022, decidimos que habría que realizar un plan de gestión de la configuración. 
  * Definición de ramas: Acordamos que hariamos una rama por iteración.
- * Tratamiento de versiones del sistema y de los archivos conextensión .vpp. , se encargaría de definirlo el 
+ * Tratamiento de versiones del sistema y de los archivos con extensión .vpp, que se encargaría de definirlo el 
    equipo 1 [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/13#issue-1442831031)
  * Planificación de releases y su respectivo versionado.
  
 ## -\>Clases del proyecto.
-Acordamos que nuestro proyecto lo consiturían varias clases. las cuales desarrollariamos en un diagrama de clases, del que se encargaría para la próxima semana el equipo 2.[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/14#issue-1442833875)
+Acordamos que nuestro proyecto lo constituirían varias clases, las cuales serán desarrolladas en un diagrama de clases, del que se encargaría para la próxima semana el equipo 2.[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/14#issue-1442833875)
 
 ## -\>Repartir tareas, y fecha estimada.
- * Subir pdf explicativo del coste económico final del proyecto, añadiendo los costes adiccionales establecidos en la reunión 2 (Equipo 3)[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/15#issue-1442836260)
+ * Subir pdf explicativo del coste económico final del proyecto, añadiendo los costes adicionales establecidos en la reunión 2 (Equipo 3)[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/15#issue-1442836260)
  * Excel planificación temporal (Equipo 2)[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/16#issue-1442838338)
  * Desarrollo de pdf casos de usos conjunto y definición de requisitos en archivo .vpp (Equipo 1)[issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/17#issue-1442840245)
  * Ir desarrollando la iteración 1 en base a los roles de cada equipo basándonos en el calendario establecido.
@@ -109,13 +109,13 @@ Tras avanzar con el proyecto, nos encontramos ante diversas dudas y decidimos re
  
 
 ## -\>Número de aplicaciones a realizar y Tiempo deseable de finalización.
-El cleinte nos mostró su deseo de finalización del proyecto para el día 22 de Diciembre de 2022.
-Ante ello, y la gran carga que suponía llegar a elaborar las 4 aplicaciones, se firmó un acuerdo con él, en el que se decidía que el equipo realizaría solamente 2 aplicaciones (peregirnos y servidor).
+El cliente nos mostró su deseo de finalización del proyecto para el día 22 de Diciembre de 2022.
+Ante ello, y la gran carga que suponía llegar a elaborar las 4 aplicaciones, se firmó un acuerdo con él, en el que se decidía que el equipo realizaría solamente 2 aplicaciones (peregrinos y servidor).
 
 
 
 ## -\>Nueva reunión ante los cambios.
-El cambio del proyecto llevo a cabo la parelización de la planificación que se habia realizado para el proyecto y acordamos reunirnos el fin de semana >19/11/2022, todos los miembros del grupo para planificar una nueva versión.
+El cambio del proyecto llevó a cabo la paralización de la planificación que se había realizado para el proyecto y acordamos reunirnos el fin de semana >19/11/2022, todos los miembros del grupo para planificar una nueva versión.
 
 En esta reunión asistieron todos los integrantes del grupo menos Javier González y no surgió ningún imprevisto.
 
@@ -123,24 +123,24 @@ En esta reunión asistieron todos los integrantes del grupo menos Javier Gonzál
 
 # REUNIÓN 5: 22/11/2022
 
-**Por temas de alta carga de trabjo y disponibilidad de todos los miembros del grupo, la reunión se atrasó hasta dicho día**
+**Por temas de alta carga de trabajo y disponibilidad de todos los miembros del grupo, la reunión se atrasó hasta dicho día**
 > En ella teníamos como objetivo tratar los siguientes puntos: 
->1. Nueva planificación .
+>1. Nueva planificación.
 >2. Nueva organización del proyecto.
 >3. Repartir tareas y estimar fecha.
 
 ## -\>1. Nueva planificación.
 En esta reunión, nos encontramos ante una situación crítica. Quedan pocas semanas para la finalización del proyecto y debíamos reducir los tiempos de realización de cada fase del PUD.
-Además se decidió, que tras compartir las dos aplicaciones los mismos casos de uso, con distintas funcionalidades para cada aplicación, se realizarían paralelamente en la misma iteración(Pensamos que era lo correcto a la hora de tiempos y simplicidad).
+Además se decidió, que tras compartir las dos aplicaciones los mismos casos de uso, con distintas funcionalidades para cada aplicación, se realizarían paralelamente en la misma iteración (pensamos que era lo correcto a la hora de tiempos y simplicidad).
 ## -\>2.Nueva organización del proyecto.
-Tras abordar solámente las aplicaciones de los peregrinos y del servidor, decidimos cambiar los CDU5 y CDU6.Pusimos varias propuestas en común, y se acordó que las mejores opciones serían:
+Tras abordar solamente las aplicaciones de los peregrinos y del servidor, decidimos cambiar los CDU5 y CDU6. Pusimos varias propuestas en común, y se acordó que las mejores opciones serían:
    - CDU5: Acceder a ofertas.
    - CDU6: Reservar oferta.
 ## -\>3.Repartir tareas y estimar fecha.
 Tras lo hablado, surge la idea de crear una nueva página en la wiki, que abordaría todas las modificaciones de nuestro PUD, dicha tarea la realizaría el equipo 1 [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/18#issue-1459505618)
 - El equipo 2 realizaría el calendario nuevo para la planificación temporal. [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/19#issue-1459510356)
 
-Todo ello, debe quedar terminado el mísmo día y asi empezar las iteraciones con la máxima brevedad posible.
-En la reunión asistieron todos los participantes y no hubo ningín imprevisto.
+Todo ello, debe quedar terminado el mismo día y así empezar las iteraciones con la máxima brevedad posible.
+En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
 
 
