@@ -83,5 +83,5 @@ La siguiente estimación surge de la agrupación de valores provenientes de las 
 |FR 3|CDU3|Acceder información rutas|2|4|2|4|6|2|
 |FR 4|CDU4|Proponer punto de interés|3|2|2|4|5|2|
 |FR 5|CDU5|Acceder a ofertas|2|2|4|4|6|2|
-|FR 6|CDU6|Reservar oferta|3||2|2|4|5|2|
+|FR 6|CDU6|Reservar oferta|3|2|2|2|4|5|2|
 
