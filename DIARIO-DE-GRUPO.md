@@ -136,7 +136,7 @@ Además se decidió, que tras compartir las dos aplicaciones los mismos casos de
 Tras abordar solámente las aplicaciones de los peregrinos y del servidor, decidimos cambiar los CDU5 y CDU6.Pusimos varias propuestas en común, y se acordó que las mejores opciones serían:
    - CDU5: Acceder a ofertas.
    - CDU6: Reservar oferta.
->3. Repartir tareas y estimar fecha.
+## -\>3.Repartir tareas y estimar fecha.
 Tras lo hablado, surge la idea de crear una nueva página en la wiki, que abordaría todas las modificaciones de nuestro PUD, dicha tarea la realizaría el equipo 1 [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/18#issue-1459505618)
 - El equipo 2 realizaría el calendario nuevo para la planificación temporal. [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/19#issue-1459510356)
 
