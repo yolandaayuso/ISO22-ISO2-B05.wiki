@@ -7,7 +7,7 @@ Todo lo anterior fue acordado en la segunda reunión:
 
 
 # IMPORTANTE 
-> TRAS LA **REUNIÓN 3** APARECE UNA NUEVA [PLANIFICACIÓN](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLANIFICACI%C3%93N-DEL-PUD-(nueva-versi%C3%B3n))
+> TRAS LA **[REUNIÖN 4](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/DIARIO-DE-GRUPO#reuni%C3%B3n-4-16112022)** APARECE UNA NUEVA [PLANIFICACIÓN](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLANIFICACI%C3%93N-DEL-PUD-(nueva-versi%C3%B3n))
 
 
 
