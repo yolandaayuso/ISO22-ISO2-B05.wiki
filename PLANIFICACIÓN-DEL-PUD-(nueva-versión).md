@@ -24,15 +24,15 @@ Según lo decido en la segunda reunión, asignamos un caso de uso a una iteraci�
 
 * CDU 1: "Realizar login": Se debe poder acceder mediante el uso de credenciales (nombre de usuario y contraseña) a una cuenta asociada dentro de la aplicación. Gracias a ella podrán disfrutarse de las posibilidades de Pilgrimfy.
 
-* CDU 2. "Dejar comentario": Este caso de uso, trata de crear un feedback entre los distintos usuarios pertenecientes a la aplicación.
+* CDU 2. "Dejar comentario": Este caso de uso, trata de crear un feedback entre los distintos usuarios pertenecientes a la aplicación. Todo peregrino será capaz de publicar ciertos mensajes de texto para que éstos queden asociados a su perfil de forma pública.
 
-* CDU 3: "Acceder información rutas": Cualquier persona que esté realizando el camino de Santiago podrá tener acceso a toda la información que contengan las bases de datos de la aplicación sobre diferentes rutas que pueden tomar. Esto incluirá duración, longitud, nivel de dificultad, situación geográfica, puntos de interés.
+* CDU 3: "Acceder información rutas": Cualquier persona que esté realizando el camino de Santiago podrá tener acceso a toda la información que contengan las bases de datos de la aplicación sobre diferentes rutas que pueden tomar. Esto incluirá duración, longitud, nivel de dificultad, situación geográfica o puntos de interés, entre otras.
 
-* CDU 4.  "Proponer punto de interés" : Los peregrinos podrán proponer diferentes puntos de intereses para el camino que realizarán, así como: proponer paradas con alto interés turístico o religioso, hacer recomendaciones de lugares donde encontrar recursos específicos, y podrán adjuntar imágenes del mismo.
+* CDU 4.  "Proponer punto de interés" : Los peregrinos tendrán la opción de solicitar el registro de ciertos lugares que consideren enriquecedores del camino que están realizando, tanto por su alta importancia histórica o belleza. Hacer recomendaciones de lugares donde encontrar sitios únicos y  adjuntar imágenes de ellos quedará convertido en realidad en la aplicación.
 
-* CDU 5.  "Acceder a ofertas" : Los peregrinos que utilicen la aplicación podrán visualizar las ofertas disponibles que hayan propuesto los dueños de los negocios y obtener su información ( qué se oferta, número de la misma, local asociado a ella).
+* CDU 5.  "Acceder a ofertas" : Los peregrinos que utilicen la aplicación podrán visualizar las ofertas disponibles que les hayan propuesto los dueños de los negocios; así como obtener su información (qué se ofrece, cantidad de la misma, local asociado a ella, ...).
 
-* CDU 6.  "Reservar oferta" : Los peregrinos podrán tras visualizar todas las ofertas, aceptar la que deseen. Para ello deberán elegir el horario de asistencia disponible que sea de su agrado.
+* CDU 6.  "Reservar oferta" : Cualquier peregrino tendrá la posibilidad de aceptar las propuestas que consideren convenientes de entre las que recibió su usuario. Para ello, además deberán elegir el horario de asistencia disponible que sea de su agrado.
 
 ### DIAGRAMAS DE CASO DE USO 
 
@@ -59,7 +59,7 @@ Según lo decido en la segunda reunión, asignamos un caso de uso a una iteraci�
   las rutasa) y al CDU 6, ya que depende del CDU5(puesto que para reservar una oferta, antes debe haber accedido a ellas).
 
 
-### ESTIMACIÓN DE TIEMPOS DE CADA APLICACIÓN JUNTO A SU DIAGRAMA DE CASOS DE USO
+### ESTIMACIÓN DE TIEMPOS DE CADA APLICACIÓN 
  - APLICACIÓN DE LOS PEREGRINOS
 
 |**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
