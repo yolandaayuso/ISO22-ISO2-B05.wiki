@@ -132,6 +132,7 @@ En esta reunión asistieron todos los integrantes del grupo menos Javier Gonzál
 ## -\>1. Nueva planificación.
 En esta reunión, nos encontramos ante una situación crítica. Quedan pocas semanas para la finalización del proyecto y debíamos reducir los tiempos de realización de cada fase del PUD.
 Además se decidió, que tras compartir las dos aplicaciones los mismos casos de uso, con distintas funcionalidades para cada aplicación, se realizarían paralelamente en la misma iteración (pensamos que era lo correcto a la hora de tiempos y simplicidad).
+Por último, todo el grupo estuvo de acuerdo en que en la nueva planificación, no habrá solapamiento entre iteraciones
 ## -\>2.Nueva organización del proyecto.
 Tras abordar solamente las aplicaciones de los peregrinos y del servidor, decidimos cambiar los CDU5 y CDU6. Pusimos varias propuestas en común, y se acordó que las mejores opciones serían:
    - CDU5: Acceder a ofertas.
