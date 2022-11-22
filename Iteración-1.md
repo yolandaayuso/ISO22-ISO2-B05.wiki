@@ -12,7 +12,7 @@ Por otro lado, este FR1 en vista del servidor debería se capaz de:
 
 El sistema debe validar estas credenciales a través de un servicio LDAP y creará una persona.
 
-
+>Requisitos realizados en versión 0.1 vpp (adjuntado en [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1 ).
 
 # ANÁLISIS
 
