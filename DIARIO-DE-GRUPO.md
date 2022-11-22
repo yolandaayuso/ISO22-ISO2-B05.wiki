@@ -139,7 +139,7 @@ Tras abordar solamente las aplicaciones de los peregrinos y del servidor, decidi
    - CDU6: Reservar oferta.
 ## -\>3.Repartir tareas y estimar fecha.
 Tras lo hablado, surge la idea de crear una nueva página en la wiki, que abordaría todas las modificaciones de nuestro PUD, dicha tarea la realizaría el equipo 1 [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/18#issue-1459505618)
-- El equipo 2 realizaría el calendario nuevo para la planificación temporal. [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/19#issue-1459510356)
+El equipo 2 realizaría el calendario nuevo para la planificación temporal. [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/19#issue-1459510356)
 
 Todo ello, debe quedar terminado el mismo día y así empezar las iteraciones con la máxima brevedad posible.
 En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
