@@ -6,6 +6,12 @@ Todo lo anterior fue acordado en la segunda reunión:
 >30/10/2022.
 
 
+# IMPORTANTE 
+> TRAS LA **REUNIÓN 3** APARECE UNA NUEVA [PLANIFICACIÓN](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLANIFICACI%C3%93N-DEL-PUD-(nueva-versi%C3%B3n))
+
+
+
+
 
 ### EQUIPO ###
 El equipo está formado por 6 personas, y aunque todos hemos adquirido a lo largo de la carrera, más o menos, las mismas competencias, decidimos especializar a cada pareja en unas disciplinas u otras, de tal forma que así también asignáramos un coste determinado a la hora trabajada según la persona.
