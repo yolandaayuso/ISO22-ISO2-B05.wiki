@@ -32,8 +32,6 @@ Según lo decido en la segunda reunión, asignamos un caso de uso a una iteraci�
 * CDU 6.  "Reservar oferta" : Los peregrinos podrán tras visualizar todas las ofertas, aceptar la que deseen. Para ello deberán elegir el horario de asistencia disponible que sea de su agrado.
 
 
-El CDU1 tendrá prioridad 1 (es decir, todos los casos de uso dependen de él, es la línea base de nuestro programa), los CDU2,CDU3,CDU5 tienen prioridad 2, y encontramos con prioridad 3 al CDU4 puesto que depende del CDU3 y al CDU 6, ya que depende del CDU5.
-
 
 ### TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO 
 
@@ -46,6 +44,11 @@ El CDU1 tendrá prioridad 1 (es decir, todos los casos de uso dependen de él, e
 |FR 5|CDU5|4|2|Acceder a ofertas|
 |FR 6|CDU6|6|3|Reservar oferta|
 
+
+- El CDU1 tendrá prioridad 1 (es decir, todos los casos de uso dependen de él, es la línea base de nuestro programa).
+- Los CDU2,CDU3,CDU5 tienen prioridad 2.
+- Encontramos con prioridad 3 al CDU4 puesto que depende del CDU3(ya que para proponer un punto de interés, primero debes acceder a la información de 
+  las rutasa) y al CDU 6, ya que depende del CDU5(puesto que para reservar una oferta, antes debe haber accedido a ellas).
 
 
 ### ESTIMACIÓN DE TIEMPOS DE CADA APLICACIÓN JUNTO A SU DIAGRAMA DE CASOS DE USO
