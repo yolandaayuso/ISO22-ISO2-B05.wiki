@@ -15,6 +15,9 @@ Todo ello queda detallado a continuación.
 * FR5. Acceder a las ofertas disponibles a través de la aplicación.
 * FR6. Aceptar y reservar las ofertas disponibles.
 
+![DiagramaRequisitos](https://user-images.githubusercontent.com/72313586/203281918-b0b5d0a0-3771-42e8-863c-f49554130cd6.png)
+
+
 ### CASOS DE USO E ITERACIONES
 
 Según lo decido en la segunda reunión, asignamos un caso de uso a una iteración, por mantener cierta simplicidad. Además, decidimos realizar solapamiento, ya que estimamos que así la estimación temporal de nuestro proyecto sería menor.
@@ -31,6 +34,11 @@ Según lo decido en la segunda reunión, asignamos un caso de uso a una iteraci�
 
 * CDU 6.  "Reservar oferta" : Los peregrinos podrán tras visualizar todas las ofertas, aceptar la que deseen. Para ello deberán elegir el horario de asistencia disponible que sea de su agrado.
 
+# DIAGRAMAS DE CASO DE USO 
+
+![DiagramaCDUPeregrino](https://user-images.githubusercontent.com/72313586/203282162-4d2485af-7a49-4cb1-844f-a49c6c3dc989.png)
+
+![DiagramaCDUServidor](https://user-images.githubusercontent.com/72313586/203282230-7c7e72d6-44dc-4592-8794-19945a8c394e.png)
 
 
 ### TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO 
