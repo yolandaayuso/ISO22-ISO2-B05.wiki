@@ -1,5 +1,5 @@
 ### INTRODUCCIÓN
-Tras la **Reunión 3**, se decidió por simplicidad, reducir el número de aplicaciones a desarrollar, a un total de 2. 
+Tras la **Reunión 4**, se decidió por simplicidad, reducir el número de aplicaciones a desarrollar, a un total de 2. 
 Consideramos que las más importantes son la aplicación de los peregrinos y la aplicación del servidor.
 Esta decisión se tomó tras negociar con el cliente **Ismael Caballero**.
 Ocasionó, que surgiera una nueva planificación, junto a cambios en los casos de uso. Además, generará un coste diferente, ocasionado por la reducción de la planificación temporal.
