@@ -1,0 +1,87 @@
+### INTRODUCCIÓN
+Tras la **Reunión 3**, se decidió por simplicidad, reducir el número de aplicaciones a desarrollar, a un total de 2. 
+Consideramos que las más importantes son la aplicación de los peregrinos y la aplicación del servidor.
+Esta decisión se tomó tras negociar con el cliente **Ismael Caballero**.
+Ocasionó, que surgiera una nueva planificación, junto a cambios en los casos de uso. Además, generará un coste diferente, ocasionado por la reducción de la planificación temporal.
+Todo ello queda detallado a continuación.
+
+
+### REQUISITOS
+
+* FR1. Acceso a la aplicación con credenciales que los identifiquen.
+* FR2. Comunicación entre usuarios.
+* FR3. Acceder a la información de utilidad de cada una de las rutas almacenadas en la aplicación.
+* FR4. Proponer puntos de interés sobre rutas pre-existentes.
+* FR5. Acceder a las ofertas disponibles a través de la aplicación.
+* FR6. Aceptar y reservar las ofertas disponibles.
+
+### CASOS DE USO E ITERACIONES
+
+Según lo decido en la segunda reunión, asignamos un caso de uso a una iteración, por mantener cierta simplicidad. Además, decidimos realizar solapamiento, ya que estimamos que así la estimación temporal de nuestro proyecto sería menor.
+
+* CDU 1: "Realizar login": Se debe poder acceder mediante el uso de credenciales (nombre de usuario y contraseña) a una cuenta asociada dentro de la aplicación. Gracias a ella podrán disfrutarse de las posibilidades de Pilgrimfy.
+
+* CDU 2. "Dejar comentario": Este caso de uso, trata de crear un feedback entre los distintos usuarios pertenecientes a la aplicación.
+
+* CDU 3: "Acceder información rutas": Cualquier persona que esté realizando el camino de Santiago podrá tener acceso a toda la información que contengan las bases de datos de la aplicación sobre diferentes rutas que pueden tomar. Esto incluirá duración, longitud, nivel de dificultad, situación geográfica, puntos de interés.
+
+* CDU 4.  "Proponer punto de interés" : Los peregrinos podrán proponer diferentes puntos de intereses para el camino que realizarán, así como: proponer paradas con alto interés turístico o religioso, hacer recomendaciones de lugares donde encontrar recursos específicos, y podrán adjuntar imágenes del mismo.
+
+* CDU 5.  "Acceder a ofertas" : Los peregrinos que utilicen la aplicación podrán visualizar las ofertas disponibles que hayan propuesto los dueños de los negocios y obtener su información ( qué se oferta, número de la misma, local asociado a ella).
+
+* CDU 6.  "Reservar oferta" : Los peregrinos podrán tras visualizar todas las ofertas, aceptar la que deseen. Para ello deberán elegir el horario de asistencia disponible que sea de su agrado.
+
+
+El CDU1 tendrá prioridad 1 (es decir, todos los casos de uso dependen de él, es la línea base de nuestro programa), los CDU2,CDU3,CDU5 tienen prioridad 2, y encontramos con prioridad 3 al CDU4 puesto que depende del CDU3 y al CDU 6, ya que depende del CDU5.
+
+
+### TABLA RESUMEN DE LOS DISTINTOS CASOS DE USO 
+
+|**FR**|**CDU**|**ITERACIÓN**|**PRIORIDAD**|**DEFINICIÓN**|
+| :-: | :-: | :-: | :-: | :-: |
+|FR 1|CDU1|1|1|Realizar login|
+|FR 2|CDU2|2|2|Dejar comentario|
+|FR 3|CDU3|3|2|Acceder información de rutas|
+|FR 4|CDU4|5|3|Proponer punto de interés|
+|FR 5|CDU5|4|2|Acceder a ofertas|
+|FR 6|CDU6|6|3|Reservar oferta|
+
+
+
+### ESTIMACIÓN DE TIEMPOS DE CADA APLICACIÓN JUNTO A SU DIAGRAMA DE CASOS DE USO
+ - APLICACIÓN DE LOS PEREGRINOS
+
+|**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
+|:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|FR 1|CDU1|Realizar login|1|1|2|3|2|1|
+|FR 2|CDU2|Dejar comentario|2|1|2|3|2|1|
+|FR 3|CDU3|Acceder información rutas|2|2|1|2|3|1|
+|FR 4|CDU4|Proponer punto de interés|3|1|1|3|2|1|
+|FR 5|CDU5|Acceder a ofertas|2|1|2|2|3|1|
+|FR 6|CDU6|Reservar oferta|3|1|1|1|3|1|
+
+
+- APLICACIÓN DEL SERVIDOR
+
+|**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
+|:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|FR 1|CDU1|Realizar login|1|1|2|3|2|1|
+|FR 2|CDU2|Dejar comentario|2|1|2|3|2|1|
+|FR 3|CDU3|Acceder información rutas|2|2|1|2|3|1|
+|FR 4|CDU4|Proponer punto de interés|3|1|1|1|3|1|
+|FR 5|CDU5|Acceder a ofertas|2|1|2|2|3|1|
+|FR 6|CDU6|Reservar oferta|3|1|1|3|2|1|
+
+
+
+La siguiente estimación surge de la agrupación de valores provenientes de las anteriores tablas en función de cada caso de uso y para cada disciplina por la que éste es tratado:
+
+|**REQ**|**CDU**|**DEFINICIÓN**|**PRIORIDAD**|**REQUISITOS**|**ANÁLISIS**|**DISEÑO**|**IMPLEMENTACIÓN**|**PRUEBAS**|
+|:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|FR 1|CDU1|Realizar login|1|2|4|6|4|2|
+|FR 2|CDU2|Dejar comentario|2|2|4|6|4|2|
+|FR 3|CDU3|Acceder información rutas|2|4|2|4|6|2|
+|FR 4|CDU4|Proponer punto de interés|3|2|2|4|5|2|
+|FR 5|CDU5|Acceder a ofertas|2|2|4|4|6|2|
+|FR 6|CDU6|Reservar oferta|3||2|2|4|5|2|
+
