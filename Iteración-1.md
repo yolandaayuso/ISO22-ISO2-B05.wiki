@@ -1,6 +1,6 @@
 La iteración corresponde con el desarrollo del CDU 1 (Realizar login) y con el FR1 (Acceso a la aplicación con credenciales que los identifiquen). En esta iteración debe permitir el inicio de sesión con los credenciales correspondientes. 
 
-# REQUISITOS
+# REQUISITOS **(#22/11/22 --> Raúl y Yolanda)**
 En el FR1 el usuario, en nuestro caso el peregrino, debe ser capaz de: 
 * Registrarse en caso de ser un nuevo usuario
 * Iniciar sesión con usuario y contraseña
@@ -12,15 +12,34 @@ Por otro lado, este FR1 en vista del servidor debería se capaz de:
 
 El sistema debe validar estas credenciales a través de un servicio LDAP y creará una persona.
 
->Requisitos realizados en versión 0.1 vpp (adjuntado en [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1 ).
+>Requisitos realizados en la versión 0.1 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1.
 
-# ANÁLISIS
+> **Issues**
+https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/21
+https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/20
 
+# ANÁLISIS **(#22/11/22 --> Enrique y Álvaro)**
 
-# DISEÑO 
+Durante esta fase pensamos en la utilización de dos entidades como lo son el nombre de usuario y la contraseña para formar otra nueva: la entidad peregrino. Dichos atributos serán accedidos por una clase de control llamada que gestionará los datos del usuario y que, en el caso de la aplicación del cliente, se comunicará con su interfaz.
 
+Por otro lado, en la aplicación del servidor se añade una entidad de persistencia que actuará como base de datos para las credenciales.
+
+>Clases de análisis realizadas en la versión 0.2 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1.
+
+> **Issues**
+https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/22
+https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/23
+
+# DISEÑO **(#23/11/22 --> Raúl y Yolanda)**
+
+>Clases de diseño realizadas en la versión 0.3 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1.
+
+> **Issues**
+https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/24
+https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/25
 
 # IMPLEMENTACIÓN 
 
 
 # PRUEBAS 
+**No realizado**
