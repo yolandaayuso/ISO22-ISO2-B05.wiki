@@ -140,8 +140,16 @@ Tras abordar solamente las aplicaciones de los peregrinos y del servidor, decidi
 ## -\>3.Repartir tareas y estimar fecha.
 Tras lo hablado, surge la idea de crear una nueva página en la wiki, que abordaría todas las modificaciones de nuestro PUD, dicha tarea la realizaría el equipo 1 [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/18#issue-1459505618)
 El equipo 2 realizaría el calendario nuevo para la planificación temporal. [issue](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/19#issue-1459510356)
+Además, se han asignado los respectivos issues para las fases correspondientes a la iteración 1.
+- Equipo 1->[REQUISITOS CDU1 APP PEREGRINOS](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/20#issue-1460124111)  y [REQUISITOS CDU1 APP SERVIDOR](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/21#issue-1460124882)
+[DISEÑO CDU1 APP PEREGRINOS](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/24#issue-1460128147)
+[DISEÑO CDU1 APP SERVIDOR](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/25#issue-1460128630)
+- Equipo 2-> [ANÁLISIS CDU1 APP PEREGRINOS](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/22#issue-1460126263) y [ANÁLISIS CDU1 APP SERVIDOR]
+(https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/23#issue-1460127028)
+- Equipo 3-> [IMPLEMENTACIÓN CDU 1 APP PEREGRINOS](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/26#issue-1460129526) y [IMPLEMENTACIÓN CDU1 APP SERVIDOR](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/27#issue-1460130293)
 
-Todo ello, debe quedar terminado el mismo día y así empezar las iteraciones con la máxima brevedad posible.
+Todo los issues no correspondientes a la iteración 1, debe quedar terminado el mismo día y así empezar las iteraciones con la máxima brevedad posible.
+Además, deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 1.
 En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
 
 
