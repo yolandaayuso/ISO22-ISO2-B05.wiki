@@ -13,11 +13,15 @@ Por otro lado, este FR2 en vista del servidor debería se capaz de:
 * Hacer visible comentario para el resto de usuarios.
 * Realizar recuento likes en base a un comentario publicado.
 
-# ANÁLISIS
+# ANÁLISIS (#24/11/22 --> Enrique y Álvaro)
 
-# DISEÑO
 
-# IMPLEMENTACIÓN
+# DISEÑO (#25/11/22 --> Raúl y Yolanda)
+
+
+# IMPLEMENTACIÓN (#28/11/22 --> Javier y Laura)
 
 # PRUEBAS
+
+No realizado
 
