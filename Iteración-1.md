@@ -39,7 +39,7 @@ https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/24
 https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/25
 
 # IMPLEMENTACIÓN **(#23/11/22 --> Laura y Javier)**
-Versiones de las clases requeridas:
+Versiones de las clases requeridas (decididas en la reunión https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/DIARIO-DE-GRUPO#reuni%C3%B3n-5-22112022):
 * Usuario (Versión 0.1.0)
 * Peregrino (Versión 0.1.0)
 * Agente (Versión 0.1.0) 
