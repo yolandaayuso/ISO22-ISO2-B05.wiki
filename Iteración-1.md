@@ -38,8 +38,14 @@ https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/23
 https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/24
 https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/25
 
-# IMPLEMENTACIÓN 
+# IMPLEMENTACIÓN **(#23/11/22 --> Laura y Javier)**
+Versiones de las clases requeridas:
+* Usuario (Versión 0.1.0)
+* Peregrino (Versión 0.1.0)
+* Agente (Versión 0.1.0) 
+* IU_Usuario (Versión 0.1.0)
+* ControlEnvioMensajes (Versión 0.1.0)
 
-
+La clase de IU_Usuario es necesario solo para la aplicación de peregrinos, debido a que la del servidor no tiene interfaz. Ambas aplicaciones tienen la version 0.1.0.
 # PRUEBAS 
 **No realizado**
