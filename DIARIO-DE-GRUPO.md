@@ -130,7 +130,7 @@ En esta reunión asistieron todos los integrantes del grupo menos Javier Gonzál
 >3. Repartir tareas y estimar fecha.
 
 ## -\>1. Nueva planificación.
-En esta reunión, nos encontramos ante una situación crítica. Quedan pocas semanas para la finalización del proyecto y debíamos reducir los tiempos de realización de cada fase del PUD.
+En esta reunión, nos encontramos ante una situación crítica. Quedan pocas semanas para la finalización del proyecto y debíamos reducir los tiempos de realización de cada fase del PUD (esto fue posible porque durante el tiempo en que no avanzó el desarrollo del sistema, todos los miembros del grupo, sin excepción, se centró en informarse acerca de las fases de Requisitos, Análisis, Diseño e Implementación para tener claro qué hacer cuando llegase el momento).
 Además se decidió, que tras compartir las dos aplicaciones los mismos casos de uso, con distintas funcionalidades para cada aplicación, se realizarían paralelamente en la misma iteración (pensamos que era lo correcto a la hora de tiempos y simplicidad).
 Por último, todo el grupo estuvo de acuerdo en que en la nueva planificación, no habrá solapamiento entre iteraciones
 ## -\>2.Nueva organización del proyecto.
