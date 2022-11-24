@@ -154,8 +154,8 @@ Además, se han asignado los respectivos issues para las fases correspondientes 
 Tras poner en común diferentes ideas relacionadas con el caso de uso que debía materializarse en código fuente durante la primera iteración (generado en la disciplina de Implementación), realizamos una estimación de qué versiones serían necesarias para sus componentes. 
 Esto permitirá mantener la trazabilidad con el paso del tiempo y de los releases de nuevas clases.
 
-Todo los issues no correspondientes a la iteración 1, deben quedar terminados el mismo día y así empezar las iteraciones con la máxima brevedad posible.
-Además, deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 1.
-En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
+>Todo los issues no correspondientes a la iteración 1, deben quedar terminados el mismo día y así empezar las iteraciones con la máxima brevedad posible.
+>Además, deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 1.
+>En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
 
 
