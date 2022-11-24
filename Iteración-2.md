@@ -13,6 +13,8 @@ Por otro lado, este FR2 en vista del servidor debería se capaz de:
 * Hacer visible comentario para el resto de usuarios.
 * Realizar recuento likes en base a un comentario publicado.
 
+>Diagrama de requisitos y de casos de uso realizados en la versión 0.3 de PROYECTO.vpp de la [Rama iteración 2](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion2).
+
 > **Issues**
 [issue22](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/28)
 [issue23](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/29)
@@ -23,7 +25,7 @@ Durante esta fase pensamos en la utilización de dos entidades como lo son el no
 
 Por otro lado, en la aplicación del servidor se añade una entidad de persistencia que actuará como base de datos para las credenciales.
 
->Clases de análisis realizadas en la versión 0.2 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1).
+>Diagrama de clases de análisis realizadas en la versión 0.4 de PROYECTO.vpp de la [Rama iteración 2](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion2).
 
 > **Issues**
 [issue22](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/30)
@@ -32,8 +34,8 @@ Por otro lado, en la aplicación del servidor se añade una entidad de persisten
 # DISEÑO (#25/11/22 --> Raúl y Yolanda)
 
 > **Issues**
-[issue22](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/30)
-[issue23](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/31)
+[issue22](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/32)
+[issue23](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/33)
 
 # IMPLEMENTACIÓN (#28/11/22 --> Javier y Laura)
 
