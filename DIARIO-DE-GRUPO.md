@@ -159,3 +159,35 @@ Esto permitirá mantener la trazabilidad con el paso del tiempo y de los release
 >En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
 
 
+
+
+
+# REUNIÓN 6: 24/11/2022
+
+> En ella teníamos como objetivo tratar los siguientes puntos: 
+>1.Comentar avance del proyecto.
+>2. Definir las versiones clases la iteración 2.
+
+## -\>1. Comentar avance del proyecto.
+Tras realizar la iteración 1, decidimos reunirnos para comentar si había habido algun imprevisto en la misma.
+El grupo estuvo de acuerdo que había ido correctamente la evolución.
+Por tanto, hoy comenzará iteración 2, quedando asignadas las tareas:
+- Equipo 1: 
+- Equipo 2:
+- Equipo 3: 
+
+>2. Definir las versiones clases la iteración 2.
+
+Tras poner en común diferentes ideas relacionadas con el caso de uso que debía materializarse en código fuente durante la segunda iteración (generado en la disciplina de Implementación), realizamos una estimación de qué versiones serían necesarias para sus componentes. 
+Esto permitirá mantener la trazabilidad con el paso del tiempo y de los releases de nuevas clases.
+
+
+>Deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 2.
+>En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
+
+
+
+ 
+
+
+
