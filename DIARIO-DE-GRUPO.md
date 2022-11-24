@@ -163,10 +163,8 @@ Esto permitirá mantener la trazabilidad con el paso del tiempo y de los release
 
 
 # REUNIÓN 6: 24/11/2022
-
 > En ella teníamos como objetivo tratar los siguientes puntos: 
-
->1.Comentar avance del proyecto.
+>1. Comentar avance del proyecto.
 >2. Definir las versiones clases la iteración 2.
 
 ## -\>1. Comentar avance del proyecto.
