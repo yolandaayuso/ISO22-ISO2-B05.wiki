@@ -46,6 +46,12 @@ Versiones de las clases requeridas:
 * IU_Usuario (Versión 0.1.0)
 * ControlEnvioMensajes (Versión 0.1.0)
 
-La clase de IU_Usuario es necesario solo para la aplicación de peregrinos, debido a que la del servidor no tiene interfaz. Ambas aplicaciones tienen la version 0.1.0.
+La clase de IU_Usuario es necesaria sólo para la aplicación de peregrinos, debido a que la del servidor no tiene interfaz. Ambas aplicaciones tienen la version 0.1.0.
+
+> **Issues**
+https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/26
+https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/27
+
+
 # PRUEBAS 
 **No realizado**
