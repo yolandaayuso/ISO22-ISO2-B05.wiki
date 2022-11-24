@@ -12,11 +12,12 @@ Por otro lado, este FR1 en vista del servidor debería se capaz de:
 
 El sistema debe validar estas credenciales a través de un servicio LDAP y creará una persona.
 
->Requisitos realizados en la versión 0.1 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1.
+>Requisitos realizados en la versión 0.1 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1).
 
 > **Issues**
-https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/21
-https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/20
+[issue20](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/20)
+[issue21](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/21)
+
 
 # ANÁLISIS **(#22/11/22 --> Enrique y Álvaro)**
 
@@ -24,22 +25,22 @@ Durante esta fase pensamos en la utilización de dos entidades como lo son el no
 
 Por otro lado, en la aplicación del servidor se añade una entidad de persistencia que actuará como base de datos para las credenciales.
 
->Clases de análisis realizadas en la versión 0.2 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1.
+>Clases de análisis realizadas en la versión 0.2 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1).
 
 > **Issues**
-https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/22
-https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/23
+[issue22](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/22)
+[issue23](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/23)
 
 # DISEÑO **(#23/11/22 --> Raúl y Yolanda)**
 
->Clases de diseño realizadas en la versión 0.3 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1.
+>Clases de diseño realizadas en la versión 0.3 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1).
 
 > **Issues**
-https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/24
-https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/25
+[issue24](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/24)
+[issue25](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/25)
 
 # IMPLEMENTACIÓN **(#23/11/22 --> Laura y Javier)**
-Versiones de las clases requeridas (decididas en la reunión https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/DIARIO-DE-GRUPO#reuni%C3%B3n-5-22112022):
+Versiones de las clases requeridas (decididas en la [reunión 5](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/DIARIO-DE-GRUPO#reuni%C3%B3n-5-22112022)):
 * Usuario (Versión 0.1.0)
 * Peregrino (Versión 0.1.0)
 * Agente (Versión 0.1.0) 
@@ -49,8 +50,8 @@ Versiones de las clases requeridas (decididas en la reunión https://github.com/
 La clase de IU_Usuario es necesaria sólo para la aplicación de peregrinos, debido a que la del servidor no tiene interfaz. Ambas aplicaciones tienen la version 0.1.0.
 
 > **Issues**
-https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/26
-https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/27
+[issue26](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/26)
+[issue27](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/27)
 
 
 # PRUEBAS 
