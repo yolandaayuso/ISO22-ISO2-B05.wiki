@@ -128,6 +128,7 @@ En esta reunión asistieron todos los integrantes del grupo menos Javier Gonzál
 >1. Nueva planificación.
 >2. Nueva organización del proyecto.
 >3. Repartir tareas y estimar fecha.
+>4. Definir las versiones clases la iteración 1.
 
 ## -\>1. Nueva planificación.
 En esta reunión, nos encontramos ante una situación crítica. Quedan pocas semanas para la finalización del proyecto y debíamos reducir los tiempos de realización de cada fase del PUD (esto fue posible porque durante el tiempo en que no avanzó el desarrollo del sistema, todos los miembros del grupo, sin excepción, se centró en informarse acerca de las fases de Requisitos, Análisis, Diseño e Implementación para tener claro qué hacer cuando llegase el momento).
@@ -148,7 +149,12 @@ Además, se han asignado los respectivos issues para las fases correspondientes 
 (https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/23#issue-1460127028)
 - Equipo 3-> [IMPLEMENTACIÓN CDU 1 APP PEREGRINOS](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/26#issue-1460129526) y [IMPLEMENTACIÓN CDU1 APP SERVIDOR](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/27#issue-1460130293)
 
-Todo los issues no correspondientes a la iteración 1, debe quedar terminado el mismo día y así empezar las iteraciones con la máxima brevedad posible.
+## -\>4. Definir las versiones clases la iteración 1.
+
+Tras poner en común diferentes ideas relacionadas con el caso de uso que debía materializarse en código fuente durante la primera iteración (generado en la disciplina de Implementación), realizamos una estimación de qué versiones serían necesarias para sus componentes. 
+Esto permitirá mantener la trazabilidad con el paso del tiempo y de los releases de nuevas clases.
+
+Todo los issues no correspondientes a la iteración 1, deben quedar terminados el mismo día y así empezar las iteraciones con la máxima brevedad posible.
 Además, deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 1.
 En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
 
