@@ -38,16 +38,6 @@ Por otro lado, en la aplicación del servidor se añade una entidad de persisten
 [issue23](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/33)
 
 # IMPLEMENTACIÓN (#28/11/22 --> Javier y Laura)
-* Usuario  (Versión 0.1.0)
-* Peregrino (Versión 0.2.0)
-* Agente (Versión 0.1.0)
-* IU_Usuario  (Versión 0.1.0)
-* ControlEnvioMensajes (Versión 0.2.0)
-* IU_Peregrino  (Versión 0.1.0)
-* Reseña  (Versión 0.1.0)
-* IU_ManejoApp  (Versión 0.1.0)
-
-Las clases IU_ManejoApp, IU_Usuario y IU_Peregrino son sólo para la aplicación de peregrino.
 
 # PRUEBAS
 
