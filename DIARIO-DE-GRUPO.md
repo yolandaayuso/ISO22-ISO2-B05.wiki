@@ -198,7 +198,8 @@ Finalmente, hoy comenzará iteración 3, quedando asignadas las tareas (además 
 ## -\>2. Valorar la unión de las ramas de la iteración 1 y 2 con la principal.
 Al haberse desarrollado correctamente hasta ahora dichas iteraciones, pensamos que había llegado el momento de conectar aquello que se tenía en la rama principal del repositorio con todo lo desarrollado en las de ambas fases principales del proyecto.
 
-Esta operación, conocida comúnmente como <<*merge*>> materializaría lo anterior; obteniendo respectivamente, con la iteración 1 la versión 0.1.0, y la con la iteración 2 la versión 0.2.0. Sobre la marcha, pudo dejarse ejecutado el primer merge a partir de una pull request sin dependencias con los archivos implicados. No obstante, ocurrió lo contrario con el segundo, pues requería el uso de comandos para arreglar los conflictos que el propio GitHub no puede resolver por sí mismo. *Al no conocer la forma de terminar esta acción, hubo un consenso en dejar abierta la pull request y preguntar al profesor durante la siguiente práctica de laboratorio*.  
+Esta operación, conocida comúnmente como <<*merge*>> materializaría lo anterior; obteniendo respectivamente, con la iteración 1 la versión 0.1.0, y la con la iteración 2 la versión 0.2.0. Sobre la marcha, pudo dejarse ejecutado el primer merge a partir de una pull request sin dependencias con los archivos implicados. No obstante, ocurrió lo contrario con el segundo, pues requería el uso de comandos para arreglar los conflictos que el propio GitHub no puede resolver por sí mismo. 
+**Al no conocer la forma de terminar esta acción, hubo un consenso en dejar abierta la pull request y preguntar al profesor durante la siguiente práctica de laboratorio**.  
 
 >Deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 3.
 >En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
