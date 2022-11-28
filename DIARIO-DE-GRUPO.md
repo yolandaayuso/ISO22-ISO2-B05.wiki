@@ -175,28 +175,30 @@ Por tanto, hoy comenzará iteración 2, quedando asignadas las tareas:
 - Equipo 2:
 - Equipo 3: 
 
-## -\>2. Definir las versiones clases la iteración 2.
-
 
 # REUNIÓN 7: 28/11/2022
 > En ella teníamos como objetivo tratar los siguientes puntos: 
->1. Comentar avance del proyecto.
->2. Decidir merge de iteracion 1 y 2.
+>1. Comentar avance del proyecto y preparar el repositorio para una nueva iteración.
+>2. Valorar la unión de las ramas de la iteración 1 y 2 con la principal.
 
 
 ## -\>1. Comentar avance del proyecto.
-Tras realizar la iteración 2, decidimos reunirnos para comentar si había habido algun imprevisto en la misma.
-El grupo estuvo de acuerdo que había ido correctamente la evolución.
-Por tanto, hoy comenzará iteración 3, quedando asignadas las tareas:
+Tras realizar la iteración 2, decidimos reunirnos para comentar si había habido algún imprevisto en la misma.
+A pesar de haberse conseguido mantener un flujo de trabajo esperado, tras poner revisar los pasos realizados durante las fases de la iteración 2 (finalizada este mismo día), apareció un problema. Éste consiste en la incoherencias del nombrado de versiones de los diagramas contenidos en el archivo .vpp publicado en las tres primeras fases (requisitos, análisis y diseño).
+
+Para resolver la situación, hemos acordado por consenso unánime y debido a que al primer diagrama de requisitos del caso de uso 1 (primera iteración) se le asignó la versión 0.1, iríamos incrementando el número situado después del punto en una unidad con cada sucesiva fase de las tres comentadas más arriba. Así, se espera poder alcanzar la versión final detallada en [plan de configuración](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLAN-DE-CONFIGURACI%C3%93N).
+Por tanto, hoy, día 28, tras haber finalizado la iteración 2, hemos modificado el documento PROYECTO.vpp, para definir las versiones correctamnete
+
+Finalmente, hoy comenzará iteración 3, quedando asignadas las tareas (además de la creación de una rama específica para ella):
 - Equipo 1: 
 - Equipo 2:
 - Equipo 3: 
- Sin embargo,tras poner en conjunto los diseños realizados en cada fase, nos surgió el problema de la denominación de versiones de cada fase.
-En la misma, hemos acordado por consenso de todo el grupo, que tras empezar en la versión 0.1 en la primera fase de la Iteración 1, iríamos incrementando una versión más cada fase en cada iteración, concluyendo al final todo ello(si se ha desarrollado correctamente), en la versión definitiva de la iteración, acordada en [plan de configuración](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLAN-DE-CONFIGURACI%C3%93N).
-Por tanto, hoy, día 28, tras haber finalizado la iteración 2, hemos modificado el .vpp, para definir las versiones correctamnete
+ 
 
-## -\>2. Decidir merge  con la rama principal de iteracion 1 y 2.
-Al haberse desarrollado correctamnete, sin errores(hasta ahora), dichas fases, decidimos que se realizara el merge con la rama principal, ya que quedan finalizadas la iteración 1(con versión 0.1.0) y la iteración 2(con versión 0.2.0)
+## -\>2. Valorar la unión de las ramas de la iteración 1 y 2 con la principal.
+Al haberse desarrollado correctamente hasta ahora dichas iteraciones, pensamos que había llegado el momento de conectar aquello que se tenía en la rama principal del repositorio con todo lo desarrollado en las de ambas fases principales del proyecto.
+
+Esta operación, conocida comúnmente como <<*merge*>> materializaría lo anterior; obteniendo respectivamente, con la iteración 1 la versión 0.1.0, y la con la iteración 2 la versión 0.2.0. Sobre la marcha, pudo dejarse ejecutado el primer merge a partir de una pull request sin dependencias con los archivos implicados. No obstante, ocurrió lo contrario con el segundo, pues requería el uso de comandos para arreglar los conflictos que el propio GitHub no puede resolver por sí mismo. *Al no conocer la forma de terminar esta acción, hubo un consenso en dejar abierta la pull request y preguntar al profesor durante la siguiente práctica de laboratorio*.  
 
 >Deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 3.
 >En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
