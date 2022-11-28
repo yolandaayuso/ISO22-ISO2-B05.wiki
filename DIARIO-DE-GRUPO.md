@@ -195,7 +195,7 @@ Por tanto, hoy comenzará iteración 3, quedando asignadas las tareas:
 En la misma, hemos acordado por consenso de todo el grupo, que tras empezar en la versión 0.1 en la primera fase de la Iteración 1, iríamos incrementando una versión más cada fase en cada iteración, concluyendo al final todo ello(si se ha desarrollado correctamente), en la versión definitiva de la iteración, acordada en [plan de configuración](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLAN-DE-CONFIGURACI%C3%93N).
 Por tanto, hoy, día 28, tras haber finalizado la iteración 2, hemos modificado el .vpp, para definir las versiones correctamnete
 
-## -\>2. DDecidir merge  con la rama principal de iteracion 1 y 2.
+## -\>2. Decidir merge  con la rama principal de iteracion 1 y 2.
 Al haberse desarrollado correctamnete, sin errores(hasta ahora), dichas fases, decidimos que se realizara el merge con la rama principal, ya que quedan finalizadas la iteración 1(con versión 0.1.0) y la iteración 2(con versión 0.2.0)
 
 >Deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 3.
