@@ -177,11 +177,28 @@ Por tanto, hoy comenzará iteración 2, quedando asignadas las tareas:
 
 ## -\>2. Definir las versiones clases la iteración 2.
 
-Tras poner en común diferentes ideas relacionadas con el caso de uso que debía materializarse en código fuente durante la segunda iteración (generado en la disciplina de Implementación), realizamos una estimación de qué versiones serían necesarias para sus componentes. 
-Esto permitirá mantener la trazabilidad con el paso del tiempo y de los releases de nuevas clases.
+
+# REUNIÓN 7: 28/11/2022
+> En ella teníamos como objetivo tratar los siguientes puntos: 
+>1. Comentar avance del proyecto.
+>2. Decidir merge de iteracion 1 y 2.
 
 
->Deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 2.
+## -\>1. Comentar avance del proyecto.
+Tras realizar la iteración 2, decidimos reunirnos para comentar si había habido algun imprevisto en la misma.
+El grupo estuvo de acuerdo que había ido correctamente la evolución.
+Por tanto, hoy comenzará iteración 3, quedando asignadas las tareas:
+- Equipo 1: 
+- Equipo 2:
+- Equipo 3: 
+ Sin embargo,tras poner en conjunto los diseños realizados en cada fase, nos surgió el problema de la denominación de versiones de cada fase.
+En la misma, hemos acordado por consenso de todo el grupo, que tras empezar en la versión 0.1 en la primera fase de la Iteración 1, iríamos incrementando una versión más cada fase en cada iteración, concluyendo al final todo ello(si se ha desarrollado correctamente), en la versión definitiva de la iteración, acordada en [plan de configuración](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLAN-DE-CONFIGURACI%C3%93N).
+Por tanto, hoy, día 28, tras haber finalizado la iteración 2, hemos modificado el .vpp, para definir las versiones correctamnete
+
+## -\>2. DDecidir merge  con la rama principal de iteracion 1 y 2.
+Al haberse desarrollado correctamnete, sin errores(hasta ahora), dichas fases, decidimos que se realizara el merge con la rama principal, ya que quedan finalizadas la iteración 1(con versión 0.1.0) y la iteración 2(con versión 0.2.0)
+
+>Deben cumplirse los tiempos correspondientes a los issues de las fases de la iteración 3.
 >En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
 
 
