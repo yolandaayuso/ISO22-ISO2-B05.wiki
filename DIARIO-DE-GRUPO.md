@@ -171,9 +171,9 @@ Esto permitirá mantener la trazabilidad con el paso del tiempo y de los release
 Tras realizar la iteración 1, decidimos reunirnos para comentar si había habido algun imprevisto en la misma.
 El grupo estuvo de acuerdo que había ido correctamente la evolución.
 Por tanto, hoy comenzará iteración 2, quedando asignadas las tareas:
-- Equipo 1: 
-- Equipo 2:
-- Equipo 3: 
+- Equipo 1: [Requisitos it2 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/28#issue-1463579222)[Requisitos it2 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/29#issue-1463579694) [Diseño it2 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/32#issue-1463581958) [Diseño it2 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/33#issue-1463582980)
+- Equipo 2:[Analisis it2 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/30#issue-1463580087)[Analisis it2 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/31#issue-1463580355)
+- Equipo 3: [Implementacion it2 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/34#issue-1463583552)[Implementacion it2 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/35#issue-1463583942)
 
 
 # REUNIÓN 7: 28/11/2022
@@ -190,10 +190,10 @@ Para resolver la situación, hemos acordado por consenso unánime y debido a que
 Por tanto, hoy, día 28, tras haber finalizado la iteración 2, hemos modificado el documento PROYECTO.vpp, para definir las versiones correctamnete
 
 Finalmente, hoy comenzará iteración 3, quedando asignadas las tareas (además de la creación de una rama específica para ella):
-- Equipo 1: 
-- Equipo 2:
-- Equipo 3: 
- 
+- Equipo 1: [Requisitos it3 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/36#issue-1466220415)[Requisitos it3 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/37#issue-1466221512) [Diseño it3 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/40#issue-1466224805) [Diseño it3 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/41#issue-1466225676)
+- Equipo 2:[Analisis it3 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/38#issue-1466222942)[Analisis it3 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/39#issue-1466223717)
+- Equipo 3: [Implementacion it3 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/42#issue-1466226607)[Implementacion it3 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/43#issue-1466228410)
+
 
 ## -\>2. Valorar la unión de las ramas de la iteración 1 y 2 con la principal.
 Al haberse desarrollado correctamente hasta ahora dichas iteraciones, pensamos que había llegado el momento de conectar aquello que se tenía en la rama principal del repositorio con todo lo desarrollado en las de ambas fases principales del proyecto.
