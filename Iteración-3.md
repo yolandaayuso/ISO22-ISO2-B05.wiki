@@ -16,7 +16,13 @@ Por otro lado, este FR3 en vista del servidor debería se capaz de:
 [issue36](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/36)
 [issue37](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/37)
 
-# ANÁLISIS 
+# ANÁLISIS (#29/11/22 --> Enrique y Álvaro)
+
+Para afrontar esta fase en función del caso de uso utilizado en esta iteración, pensamos en diferentes clases de análisis en función de la app destino:
+
+- App de los peregrinos: Se empleará una clase "boundary", para representar la interfaz que el usuario tendría al utilizar sistema; otra clase "control" que gestionará el envío de información que quiera manipularse; y una serie de clases "entity" que contendrán cada uno de los datos que quieren registrarse sobre las rutas (además de una clase específica que las guardará representando en sí una determinada ruta).
+
+- App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto de ellas están presentes. En adición, se incluye unas clases "entity" con el objetivo de representar qué ruta es elegida por un determinado usuario, además de una base de datos tanto para dichas elecciones como para las rutas disponibles en el propio servidor.
 
 # DISEÑO 
 
