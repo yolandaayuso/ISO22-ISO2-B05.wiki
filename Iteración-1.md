@@ -33,6 +33,18 @@ Por otro lado, en la aplicación del servidor se añade una entidad de persisten
 
 # DISEÑO **(#23/11/22 --> Raúl y Yolanda)**
 
+Para la fase de diseño decidimos hacer un diagrama de clases.
+
+Hemos realizado dos diagramas de clase: uno para la app del peregrino y otro para la app del servidor
+
+Dividimos el de peregrino en tres paquetes, presentación_V1, dominio_V1, persistencia_V1.
+
+En presentación podemos encontrar la interfaz IU_Usuario.
+
+En dominio podemos encontrar el ControlEnvioMensajes y  una clase para el usuario, que podrá ser un peregrino. En ella encontramos los datos de inicio de sesion, además de, el metódo para iniciar sesión(iniciarSesion) y otro adicional para recuperar la contraseña(recuperarContraseña)
+
+En el del servidor, definimos sólo dominio_V1 y persistencia_V1.
+
 >Clases de diseño realizadas en la versión 0.3 de PROYECTO.vpp de la iteración [Rama iteración 1](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion1).
 
 > **Issues**
