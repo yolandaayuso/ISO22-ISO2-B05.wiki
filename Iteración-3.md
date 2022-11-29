@@ -24,8 +24,16 @@ Para afrontar esta fase en función del caso de uso utilizado en esta iteración
 
 - App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto de ellas están presentes. En adición, se incluye unas clases "entity" con el objetivo de representar qué ruta es elegida por un determinado usuario, además de una base de datos tanto para dichas elecciones como para las rutas disponibles en el propio servidor.
 
-# DISEÑO 
+# DISEÑO (#29/11/22 --> Raúl y Yolanda)
 
+Hemos realizado dos diagramas de clase: uno para la app del peregrino y otro para la app del servidor
+
+Dividimos el de peregrino en tres paquetes, presentación_V3, dominio_V3, persistencia_V1.
+En presentación podemos encontrar la interfaz IU_Usuario, además de la interfaz de IU_Peregrino. y la IU_ManejoApp.
+En la interfaz IU_ManejoApp, se añade submmitVerDatosRuta, y en la IU_Peregrino, se añade el método clickConsultarDatos.
+
+En dominio, en la clase peregrino, añadimos respecto a la iteración 2, los métodos que éste puede realizar para cumplir con las funcionalidades de dicho caso de uso (accederDatosRuta).Además, surge la clase Ruta, que aglutinará los atributos que tendrá una ruta. Se añade una enumeracion, que hace referencia al atributo dificultad de la clase Ruta.El resto, queda conformado como la iteración 2. 
+Respecto al diseño de la app del servidor, se mantiene igual que la app del peregrino (exceptuando, queésta no contiene presentación).
 
 # IMPLEMENTACIÓN 
 
