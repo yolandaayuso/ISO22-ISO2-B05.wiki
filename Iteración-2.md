@@ -16,8 +16,8 @@ Por otro lado, este FR2 en vista del servidor debería se capaz de:
 >Diagrama de requisitos y de casos de uso realizados en la versión 0.3 de PROYECTO.vpp de la [Rama iteración 2](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion2).
 
 > **Issues**
-[issue22](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/28)
-[issue23](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/29)
+[issue28](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/28)
+[issue29](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/29)
 
 # ANÁLISIS (#24/11/22 --> Enrique y Álvaro)
 
@@ -28,14 +28,14 @@ Por otro lado, en la aplicación del servidor se añade una entidad de persisten
 >Diagrama de clases de análisis realizadas en la versión 0.4 de PROYECTO.vpp de la [Rama iteración 2](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion2).
 
 > **Issues**
-[issue22](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/30)
-[issue23](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/31)
+[issue30](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/30)
+[issue31](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/31)
 
 # DISEÑO (#25/11/22 --> Raúl y Yolanda)
 
 > **Issues**
-[issue22](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/32)
-[issue23](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/33)
+[issue32](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/32)
+[issue33](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/33)
 
 # IMPLEMENTACIÓN (#28/11/22 --> Javier y Laura)
 * Usuario  (Versión 0.1.0)
