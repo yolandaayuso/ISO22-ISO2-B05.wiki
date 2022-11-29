@@ -21,9 +21,9 @@ Por otro lado, este FR2 en vista del servidor debería se capaz de:
 
 # ANÁLISIS (#24/11/22 --> Enrique y Álvaro)
 
-Durante esta fase pensamos en la utilización de dos entidades como lo son el nombre de usuario y la contraseña para formar otra nueva: la entidad peregrino. Dichos atributos serán accedidos por una clase de control llamada que gestionará los datos del usuario y que, en el caso de la aplicación del cliente, se comunicará con su interfaz.
+- App de los peregrinos: Se empleará una clase "boundary", para representar la interfaz que el usuario tendría al utilizar sistema; otra clase "control" que gestionará el envío de información que quiera manipularse; y una serie de clases "entity" que contendrán cada uno de los datos que quieren registrarse sobre las rutas (además de una clase específica que las guardará representando en sí una determinada ruta).
 
-Por otro lado, en la aplicación del servidor se añade una entidad de persistencia que actuará como base de datos para las credenciales.
+- App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto de ellas están presentes. En adición, se incluye unas clases "entity" con el objetivo de representar qué ruta es elegida por un determinado usuario, además de una base de datos tanto para dichas elecciones como para las rutas disponibles en el propio servidor.
 
 >Diagrama de clases de análisis realizadas en la versión 0.4 de PROYECTO.vpp de la [Rama iteración 2](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion2).
 
