@@ -21,9 +21,11 @@ Por otro lado, este FR2 en vista del servidor debería se capaz de:
 
 # ANÁLISIS (#24/11/22 --> Enrique y Álvaro)
 
-- App de los peregrinos: Se empleará una clase "boundary", para representar la interfaz que el usuario tendría al utilizar sistema; otra clase "control" que gestionará el envío de información que quiera manipularse; y una serie de clases "entity" que contendrán cada uno de los datos que quieren registrarse sobre las rutas (además de una clase específica que las guardará representando en sí una determinada ruta).
+Para afrontar esta fase en función del caso de uso utilizado en esta iteración, pensamos en diferentes clases de análisis en función de la app destino:
 
-- App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto de ellas están presentes. En adición, se incluye unas clases "entity" con el objetivo de representar qué ruta es elegida por un determinado usuario, además de una base de datos tanto para dichas elecciones como para las rutas disponibles en el propio servidor.
+- App de los peregrinos: Se empleará una clase "boundary", para representar la interfaz que el usuario tendría al utilizar sistema y otras clases "control" que gestionarán por un lado el envío de información que quiera manipularse y por otro el tratamiento de las valoraciones hacia comentarios de otras personas. En adición, se requieren una serie de clases "entity" que harán referencia tanto a las reseñas (junto con sus likes) como las denuncias que se generen hacia ellas.
+
+- App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto de ellas están presentes. Además, se incluye unas clases "entity" con el objetivo de representar una base de datos dentro del servidor tanto para las reseñas creadas como para las denuncias hacia ellas.
 
 >Diagrama de clases de análisis realizadas en la versión 0.4 de PROYECTO.vpp de la [Rama iteración 2](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/iteracion2).
 
