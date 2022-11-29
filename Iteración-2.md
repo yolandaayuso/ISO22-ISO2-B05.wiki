@@ -34,6 +34,17 @@ Para afrontar esta fase en función del caso de uso utilizado en esta iteración
 [issue31](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/31)
 
 # DISEÑO (#25/11/22 --> Raúl y Yolanda)
+Para la fase de diseño decidimos hacer un diagrama de clases.
+
+Hemos realizado dos diagramas de clase: uno para la app del peregrino y otro para la app del servidor
+
+Dividimos el de peregrino en tres paquetes, presentación_V2, dominio_V2, persistencia_V1.
+
+En presentación podemos encontrar la interfaz IU_Usuario, además de la interfaz de IU_Peregrino. y la IU_ManejoApp.
+
+En dominio, en la clase peregrinoo, añadimos respecto a la iteración 1, los métodos que éste puede realizar para cumplir con las funcionalidades de dicho caso de uso (publicarComentario,darLikeComentario,denunciarComentario).Además, surge la clase Reseña, que aglutinará los atributos que tendrá una reseña.
+El resto, queda conformado como la iteración 1.
+Respecto al diseño de la app del servidor, se añade a ControlEnvioMensajes el método enviarSolicitudDenuncia.
 
 > **Issues**
 [issue32](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/32)
