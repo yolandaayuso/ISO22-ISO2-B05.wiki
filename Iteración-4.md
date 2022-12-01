@@ -20,7 +20,18 @@ Por otro lado, este FR4 en vista del servidor debería se capaz de:
 # ANÁLISIS 
 
 
-# DISEÑO 
+# DISEÑO (#30/12/22 --> Raúl y Yolanda)
+
+Hemos realizado dos diagramas de clase: uno para la app del peregrino y otro para la app del servidor
+
+Dividimos el de peregrino en tres paquetes, presentación_V4, dominio_V4, persistencia_V1.
+En este caso, este diagrama es modificado en dominio, donde se añade la clase punto de interés, que contiene todos los atributos que un punto de interés puede tener. También en la clase ControlEnviosMensaje se añade transmitirPuntoInteres para dar control a este nuevo requisito. 
+Así pues, dejamos una imagen del diagrama de clases de CD4 de peregrinos para poner en contexto el estado actual de la aplicaión: 
+
+![CD4_Peregrinos_diseño](https://user-images.githubusercontent.com/72313586/205135783-e2850283-32b8-4340-87fc-07625b5f5b19.png)
+
+
+Respecto al diseño de la app del servidor, se mantiene igual que la app del peregrino (exceptuando, que ésta no contiene presentación).
 
 
 # IMPLEMENTACIÓN 
