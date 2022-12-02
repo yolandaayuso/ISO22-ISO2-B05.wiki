@@ -46,7 +46,24 @@ Respecto al diseño de la app del servidor, se mantiene igual que la app del per
 [issue50](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/50)
 [issue51](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/51)
 
-# IMPLEMENTACIÓN 
+# IMPLEMENTACIÓN (#02/12/22 --> Laura y Javier)
+
+Usuario  (Versión 0.1.0)
+Peregrino (Versión 0.4.0)
+Agente  (Versión 0.1.0)
+ControlEnvioMensajes (Versión 0.3.0)
+Ruta  (Versión 0.1.0)
+Nivel_Dificultad  (Versión 0.1.0)
+Punto_Interes  (Versión 0.1.0)
+IU_Usuario  (Versión 0.1.0)
+IU_Peregrino (Versión 0.3.0)
+IU_ManejoApp (Versión 0.3.0)
+
+Estas últimas 3 clases sólo serán usadas en la aplicación del peregrino.
+
+> **Issues**
+[issue52](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/52)
+[issue53](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/53)
 
 
 # PRUEBAS
