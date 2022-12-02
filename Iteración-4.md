@@ -17,10 +17,15 @@ Por otro lado, este FR4 en vista del servidor debería se capaz de:
 [issue46](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/46)
 [issue47](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/47)
 
-# ANÁLISIS 
+# ANÁLISIS (#01/12/22 --> Enrique y Álvaro)
 
+Para afrontar esta fase en función del caso de uso utilizado en esta iteración, pensamos en diferentes clases de análisis en función de la app destino:
 
-# DISEÑO (#30/12/22 --> Raúl y Yolanda)
+App de los peregrinos: Se empleará una clase "boundary", para representar la interfaz que el usuario tendría al utilizar sistema; otra clase "control" que gestionará el envío de información que quiera manipularse; y una serie de clases "entity" que contendrán cada uno de los datos que quieren registrarse sobre los puntos de interés propuestos como su nombre, imagen, ruta o descripción (además de una clase específica que las guardará representando en sí un determinado punto de interés).
+
+App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto de ellas están presentes. En adición, se incluye unas clases "entity" con el objetivo de representar qué punto de interés es elegido por un determinado usuario, además de una base de datos para los puntos de interés en el propio servidor.
+
+# DISEÑO (#01/12/22 --> Raúl y Yolanda)
 
 Hemos realizado dos diagramas de clase: uno para la app del peregrino y otro para la app del servidor
 
