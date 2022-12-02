@@ -48,6 +48,7 @@ Respecto al diseño de la app del servidor, se mantiene igual que la app del per
 
 # IMPLEMENTACIÓN (#02/12/22 --> Laura y Javier)
 
+> **Clases y versiones utilizadas**
 Usuario  (Versión 0.1.0)
 Peregrino (Versión 0.4.0)
 Agente  (Versión 0.1.0)
