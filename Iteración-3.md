@@ -35,6 +35,10 @@ En la interfaz IU_ManejoApp, se añade submmitVerDatosRuta, y en la IU_Peregrino
 En dominio, en la clase peregrino, añadimos respecto a la iteración 2, los métodos que éste puede realizar para cumplir con las funcionalidades de dicho caso de uso (accederDatosRuta).Además, surge la clase Ruta, que aglutinará los atributos que tendrá una ruta. Se añade una enumeración, que hace referencia al atributo dificultad de la clase Ruta. El resto, queda conformado como la iteración 2. 
 Respecto al diseño de la app del servidor, se mantiene igual que la app del peregrino (exceptuando, que ésta no contiene presentación).
 
+> **Issues**
+[issue38](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/38)
+[issue39](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/39)
+
 # IMPLEMENTACIÓN (#30/11/22 --> Javier y Laura)
 
 **Clases y versiones utilizadas**
@@ -49,6 +53,10 @@ IU_Usuario  (Versión 0.1.0)
 IU_Peregrino (Versión 0.2.0)
 
 Estas últimas 3 clases sólo se emplearán en la aplicación de los peregrinos.
+
+> **Issues**
+[issue40](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/40)
+[issue41](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/41)
 
 # PRUEBAS
 
