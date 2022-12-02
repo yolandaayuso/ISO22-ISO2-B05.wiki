@@ -25,6 +25,9 @@ App de los peregrinos: Se empleará una clase "boundary", para representar la in
 
 App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto de ellas están presentes. En adición, se incluye unas clases "entity" con el objetivo de representar qué punto de interés es elegido por un determinado usuario, además de una base de datos para los puntos de interés en el propio servidor.
 
+[issue48](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/48)
+[issue49](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/49)
+
 # DISEÑO (#01/12/22 --> Raúl y Yolanda)
 
 Hemos realizado dos diagramas de clase: uno para la app del peregrino y otro para la app del servidor
