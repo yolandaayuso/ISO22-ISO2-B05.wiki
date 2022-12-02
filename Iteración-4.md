@@ -25,6 +25,7 @@ App de los peregrinos: Se empleará una clase "boundary", para representar la in
 
 App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto de ellas están presentes. En adición, se incluye unas clases "entity" con el objetivo de representar qué punto de interés es elegido por un determinado usuario, además de una base de datos para los puntos de interés en el propio servidor.
 
+> **Issues**
 [issue48](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/48)
 [issue49](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/49)
 
@@ -41,6 +42,9 @@ Así pues, dejamos una imagen del diagrama de clases de CD4 de peregrinos para p
 
 Respecto al diseño de la app del servidor, se mantiene igual que la app del peregrino (exceptuando, que ésta no contiene presentación).
 
+> **Issues**
+[issue50](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/50)
+[issue51](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/51)
 
 # IMPLEMENTACIÓN 
 
