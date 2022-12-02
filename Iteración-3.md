@@ -32,11 +32,23 @@ Dividimos el de peregrino en tres paquetes, presentación_V3, dominio_V3, persis
 En presentación podemos encontrar la interfaz IU_Usuario, además de la interfaz de IU_Peregrino. y la IU_ManejoApp.
 En la interfaz IU_ManejoApp, se añade submmitVerDatosRuta, y en la IU_Peregrino, se añade el método clickConsultarDatos.
 
-En dominio, en la clase peregrino, añadimos respecto a la iteración 2, los métodos que éste puede realizar para cumplir con las funcionalidades de dicho caso de uso (accederDatosRuta).Además, surge la clase Ruta, que aglutinará los atributos que tendrá una ruta. Se añade una enumeracion, que hace referencia al atributo dificultad de la clase Ruta.El resto, queda conformado como la iteración 2. 
-Respecto al diseño de la app del servidor, se mantiene igual que la app del peregrino (exceptuando, queésta no contiene presentación).
+En dominio, en la clase peregrino, añadimos respecto a la iteración 2, los métodos que éste puede realizar para cumplir con las funcionalidades de dicho caso de uso (accederDatosRuta).Además, surge la clase Ruta, que aglutinará los atributos que tendrá una ruta. Se añade una enumeración, que hace referencia al atributo dificultad de la clase Ruta. El resto, queda conformado como la iteración 2. 
+Respecto al diseño de la app del servidor, se mantiene igual que la app del peregrino (exceptuando, que ésta no contiene presentación).
 
-# IMPLEMENTACIÓN 
+# IMPLEMENTACIÓN (#30/11/22 --> Javier y Laura)
 
+**Clases y versiones utilizadas**
+Usuario  (Versión 0.1.0)
+Peregrino (Versión 0.3.0)
+Agente  (Versión 0.1.0)
+ControlEnvioMensajes (Versión 0.2.0)
+Ruta  (Versión 0.1.0)
+Nivel_Dificultad  (Versión 0.1.0)
+IU_ManejoApp (Versión 0.2.0)
+IU_Usuario  (Versión 0.1.0)
+IU_Peregrino (Versión 0.2.0)
+
+Estas últimas 3 clases sólo se emplearán en la aplicación de los peregrinos.
 
 # PRUEBAS
 
