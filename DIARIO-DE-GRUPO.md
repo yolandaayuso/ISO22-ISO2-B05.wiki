@@ -187,7 +187,7 @@ Tras realizar la iteración 2, decidimos reunirnos para comentar si había habid
 A pesar de haberse conseguido mantener un flujo de trabajo esperado, tras poner revisar los pasos realizados durante las fases de la iteración 2 (finalizada este mismo día), apareció un problema. Éste consiste en la incoherencias del nombrado de versiones de los diagramas contenidos en el archivo .vpp publicado en las tres primeras fases (requisitos, análisis y diseño).
 
 Para resolver la situación, hemos acordado por consenso unánime y debido a que al primer diagrama de requisitos del caso de uso 1 (primera iteración) se le asignó la versión 0.1, iríamos incrementando el número situado después del punto en una unidad con cada sucesiva fase de las tres comentadas más arriba. Así, se espera poder alcanzar la versión final detallada en [plan de configuración](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLAN-DE-CONFIGURACI%C3%93N).
-Por tanto, hoy, día 28, tras haber finalizado la iteración 2, hemos modificado el documento PROYECTO.vpp, para definir las versiones correctamnete
+Por tanto, hoy, día 28, tras haber finalizado la iteración 2, hemos modificado el documento PROYECTO.vpp, para definir las versiones correctamente.
 
 Finalmente, hoy comenzará iteración 3, quedando asignadas las tareas (además de la creación de una rama específica para ella):
 - Equipo 1: [Requisitos it3 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/36#issue-1466220415)[Requisitos it3 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/37#issue-1466221512) [Diseño it3 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/40#issue-1466224805) [Diseño it3 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/41#issue-1466225676)
@@ -206,7 +206,31 @@ Esta operación, conocida comúnmente como <<*merge*>> materializaría lo anteri
 
 
 
- 
+ # REUNIÓN 8: 05/12/2022
+> En ella teníamos como objetivo tratar los siguientes puntos: 
+>1. Comentar avance del proyecto y preparar el repositorio para una nueva iteración.
+>2. Valorar la unión de las ramas de la iteración 3 y 4 con la principal.
+>3. Tratar el tema de Gestión de Calidad.
+>4. Considerar Maven en el proyecto
+
+## -\>1. Comentar avance del proyecto.
+Tras realizar la iteración 4, decidimos reunirnos para comentar si había habido algún imprevisto en la misma.
+Hemos mantenido el flujo de trabajo esperado, finalizando la iteración 3 y 4 los días esperado.
+Finalmente, hoy seguiremos con la iteración 5, la cuál comenzó el día 2 de Diciembre, y se cumplió ese día con lo esperado, quedando asignadas las tareas (además de la creación de una rama específica para ella).
+
+## -\>2. Valorar la unión de las ramas de la iteración 3 y 4 con la principal.
+Al haberse desarrollado correctamente hasta ahora dichas iteraciones, pensamos que había llegado el momento de conectar aquello que se tenía en la rama principal del repositorio con todo lo desarrollado en las de ambas fases principales del proyecto.
+
+Esta operación, conocida comúnmente como <<*merge*>> materializaría lo anterior; obteniendo respectivamente, con la iteración 3 la versión 0.3.0, y la con la iteración 4 la versión 0.4.0. La realización de ello no causó ningún imprevisto y se ejectó correctamente.
+
+## -\>3. Tratar el tema de Gestión de Calidad.
+Cómo nos encontramos en los útlimos días de nuestro proyecto, decidimos consensuar entre todos los integrantes del grupo, qué características de la calidad realmente había cumplido nuestro proyecto, o cuál podría cumplirse en lo que quedaba de tempo.
+Para ello, decidimos detallarlas explícitamente en [gestión de la calidad](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/GESTI%C3%93N-DE-LA-CALIDAD)
+
+## -\>4. Considerar Maven en el proyecto.
+Por último, consideramos que  nos faltaba formación en un artefacto que era fundamental en el desarrollo de nuestro proyecto. Para ello, las semanas de atrás nos hemos estado formando todo el grupo en conjunto y a día de hoy, empezamos a ponerlo en práctica de la forma correcta (ya que hasta ahora por falta de conocimietos, haciamos un uso incorrecto) en nuestra iteracción 5, quedando integrado también en las iteracciones anteriores cuando se publique dicha iteración en su rama correspondiente.
 
 
 
+>Deben cumplirse los tiempos correspondientes a los issues de las iteraciones 5 y 6
+>En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
