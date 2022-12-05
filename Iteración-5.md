@@ -16,6 +16,11 @@ Por su parte, la aplicación servidor debe:
 [issue54](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/54)
 [issue55](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/55)
 
+
+Así pues, para hacer más sencilla y visual esta wiki, dejamos a continuación una captura del diagrama de requisitos hasta la iteración 5 (captura realizada a versión 0.14). 
+
+![requistios_it5](https://user-images.githubusercontent.com/72313586/205674941-5daaf053-c42b-4d08-8b33-01fa81e6ba60.png)
+
 # ANÁLISIS (#05/12/22 --> Enrique y Álvaro)
 
 Para afrontar esta fase en función del caso de uso utilizado en esta iteración, pensamos en diferentes clases de análisis en función de la app destino:
@@ -27,3 +32,19 @@ App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto
 > **Issues**
 [issue56](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/56)
 [issue57](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/57)
+
+
+# DISEÑO (#05/12/22 --> Raúl y Yolanda)
+
+Hemos realizado dos diagramas de clase: uno para la app del peregrino y otro para la app del servidor
+
+Dividimos el de peregrino en tres paquetes, presentación_V5, dominio_V5, persistencia_V1.
+En este caso, este diagrama es modificado en presentación, donde se añaden las funcionalidades necesarias para satisfacer el FR5. Se añade, dentro de la interfaz IU_ManejoApp, las funciones "submmitVerDatosOfertas()" y "submmitVerListaOfertas()", que permitirán, respectivamente, obtener todos los datos de una oferta concreta y ver todas las ofertas disponibles actualmente.  
+Por otro lado, en domino se modifican las clases "Peregrino" y "ControlEnvioMensajes", además de la **creación de una nueva clase "Oferta"** con los atributos correspondientes a la misma, que como se ha mencionado en Requisitos serán el nombre, local asociado y descripcion. Por su parte, en  la clase "Peregrino" se añaden dos nuevos métodos, "listarOfertasRecibidas" y "accederDatosOferta", que el primero devolverá una lista con las ofertas disponibles, y el segundo, dada una oferta, nos dirá sus datos. Por último, en la clase "ControlEnvioMensajes" se añaden las funciones "registrarOferta" y "distribuirOferta", que como sus nombres permiten intuir, permiten añadir una nueva oferta, y distribuirla a una serie de usuarios específicos. 
+
+
+Respecto al diseño de la app del servidor, se mantiene igual que la app del peregrino en la versión V5 (exceptuando, que ésta no contiene presentación).
+
+> **Issues**
+[issue50](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/58)
+[issue51](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/59)
