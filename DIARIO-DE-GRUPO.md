@@ -214,21 +214,22 @@ Esta operación, conocida comúnmente como <<*merge*>> materializaría lo anteri
 >4. Considerar Maven en el proyecto
 
 ## -\>1. Comentar avance del proyecto.
-Tras realizar la iteración 4, decidimos reunirnos para comentar si había habido algún imprevisto en la misma.
-Hemos mantenido el flujo de trabajo esperado, finalizando la iteración 3 y 4 los días esperado.
-Finalmente, hoy seguiremos con la iteración 5, la cuál comenzó el día 2 de Diciembre, y se cumplió ese día con lo esperado, quedando asignadas las tareas (además de la creación de una rama específica para ella).
+Tras finalizar la iteración 4, decidimos reunirnos para comentar los posibles imprevistos sucedidos en la misma.
+No obstante, hemos mantenido el flujo de trabajo esperado, finalizando la iteración 3 y 4 los días planificados.
+Finalmente, hoy seguiremos con la iteración 5, la cuál comenzó el día 2 de Diciembre, cumpliéndose así también con lo esperado, quedando asignadas las correspondientes tareas junto con la creación de una rama específica destinada a ella.
 
 ## -\>2. Valorar la unión de las ramas de la iteración 3 y 4 con la principal.
-Al haberse desarrollado correctamente hasta ahora dichas iteraciones, pensamos que había llegado el momento de conectar aquello que se tenía en la rama principal del repositorio con todo lo desarrollado en las de ambas fases principales del proyecto.
+Al haberse desarrollado correctamente hasta ahora las iteraciones del título, pensamos que había llegado el momento de conectar aquello que se tenía en la rama principal del repositorio con todo lo surgido de ambas para el crecimiento como consecuencia del proyecto.
 
-Esta operación, conocida comúnmente como <<*merge*>> materializaría lo anterior; obteniendo respectivamente, con la iteración 3 la versión 0.3.0, y la con la iteración 4 la versión 0.4.0. La realización de ello no causó ningún imprevisto y se ejectó correctamente.
+Esta operación, conocida comúnmente como <<*merge*>> materializaría lo anterior; obteniendo respectivamente, con la iteración 3 la versión 0.3.0, y la con la iteración 4 la versión 0.4.0. La realización de ello no causó ningún imprevisto y se ejecutó correctamente.
 
 ## -\>3. Tratar el tema de Gestión de Calidad.
-Cómo nos encontramos en los útlimos días de nuestro proyecto, decidimos consensuar entre todos los integrantes del grupo, qué características de la calidad realmente había cumplido nuestro proyecto, o cuál podría cumplirse en lo que quedaba de tempo.
-Para ello, decidimos detallarlas explícitamente en [gestión de la calidad](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/GESTI%C3%93N-DE-LA-CALIDAD)
+Cómo nos encontramos en los últimos días de trabajo, decidimos consensuar entre todos los integrantes del grupo, qué características de la calidad realmente había cumplido nuestro proyecto, o cuál podría cumplirse en lo que quedaba de tempo.
+Para ello, condensamos nuestras ideas una página nacida explícitamente para ello: [gestión de la calidad](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/GESTI%C3%93N-DE-LA-CALIDAD)
 
 ## -\>4. Considerar Maven en el proyecto.
-Por último, consideramos que  nos faltaba formación en un artefacto que era fundamental en el desarrollo de nuestro proyecto. Para ello, las semanas de atrás nos hemos estado formando todo el grupo en conjunto y a día de hoy, empezamos a ponerlo en práctica de la forma correcta (ya que hasta ahora por falta de conocimietos, haciamos un uso incorrecto) en nuestra iteracción 5, quedando integrado también en las iteracciones anteriores cuando se publique dicha iteración en su rama correspondiente.
+A pesar de ser conscientes de llegar tarde, tras cierto tiempo ocupados con otros asuntos relevantes del proyecto unidos a entregas y compromisos con el resto de asignaturas del curso, por fin hemos alcanzado un conocimiento suficiente como para aplicar las ventajas que ofrece Maven. Debido a esto, aunque en las iteraciones 1, 2, 3 y 4 simplemente se hayan publicado el código resultante de las disciplinas anteriores a la implementación, desde la iteración 5 será añadido lo alcanzado hasta el momento: un proyecto Maven compuesto por módulos representando la evolución del proyecto según la iteración y aplicación considerada. 
+Por todo esto, la entrega del próximo día 06/12/22 relativa a la disciplina de implementación albergará lo respectivo esta herramienta para las 5 primeras iteraciones del proyecto.
 
 
 
