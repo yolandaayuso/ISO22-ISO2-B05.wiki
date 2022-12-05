@@ -115,3 +115,20 @@ Costo:
 Por tanto, concluimos que el coste del proyecto final será de 6.270 euros
 
 
+# CONCLUSIONES 
+### TIEMPO DEL PROYECTO
+En esta nueva planificación, comenzamos nuestras iteraciones el día 22 de noviembre de 2022, iniciándo con la It 1.
+Según lo estimado, y considerando que no hay ningún imprevisto, acabaríamos las iteraciones el día 8 de diciembre de 2022.
+Según la planificación temporal estimada del proyecto, y atendiendo a nuestros supuestos, tendría una duración total de 102 horas. Podemos observar, que en esta nueva consideración, se han reducido las horas de trabajo en el proyecto, esto se debe a 2 factores:
+>La reducción del poryecto a 2 aplicaciones sólamente (en la inicial, desarrollábamos 4 aplicaciones).
+>La  formación por parte de todos los integrantes del grupo en las distintas fases del PUD, durante los días que el proyecto ha estado parado debido a los distintos cambios en la orientación de desarrollo del proyecto.
+
+Además, en esta nueva planificación, hemos decidido no solapar iteraciones.
+Las horas de trabajo de cada equipo, quedarían distribuidas de la siguiente manera:
+- EQUIPO 1: 42 horas
+- EQUIPO 2: 30 horas
+- EQUIPO 3: 30 horas
+
+### COSTE DEL PROYECTO 
+El presupuesto total es de 6.270 euros.
+Se ha reducido notablemente el coste respecto a la planificación anterior.
