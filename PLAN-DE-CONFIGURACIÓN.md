@@ -1,7 +1,7 @@
 En esta sección, explicamos el plan de configuración que seguirá nuestro proyecto:
 >1. Sistema de versionado.
 >2. Ramas necesarias para la gestión del proyecto.
->3. Releases que se realizarán.
+>3. Lanzamientos
 
 
 # 1.SISTEMA DE VERSIONADO.
