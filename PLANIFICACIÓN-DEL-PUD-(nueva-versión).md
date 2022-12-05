@@ -96,3 +96,22 @@ La siguiente estimación surge de la agrupación de valores provenientes de las 
 |FR 5|CDU5|Acceder a ofertas|2|2|4|4|6|2|
 |FR 6|CDU6|Reservar oferta|3|2|2|4|5|2|
 
+
+
+### COSTE DEL PROYECTO
+Tras la planificación temporal nueva realizada, obtenemos el siguiente coste para cada equipo:
+
+![image](https://user-images.githubusercontent.com/114437997/205634852-4fd76c89-bf06-4fb6-8f94-30d2a26ebdb6.png)
+
+A ello debemos sumarle el coste de la iteración 0 es de 1000 € , y el coste de la iteración final,que es de 2000 €.
+
+En esta nueva planificación, omitiremos el coste adiccional que planteamos en la planificación inicial, ya que tras tener una visión general del proyecto, consideramos que no sería necesario.
+
+Por tanto, el cálculo total del proyecto, queda:
+
+Costo: 
+![image](https://user-images.githubusercontent.com/114437997/205637398-1c2528a9-8188-4bb8-b43f-4afe87fb07be.png)
+
+Por tanto, concluimos que el coste del proyecto final será de 6.270 euros
+
+
