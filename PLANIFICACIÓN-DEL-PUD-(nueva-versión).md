@@ -121,6 +121,7 @@ En esta nueva planificación, comenzamos nuestras iteraciones el día 22 de novi
 Según lo estimado, y considerando que no hay ningún imprevisto, acabaríamos las iteraciones el día 8 de diciembre de 2022.
 Según la planificación temporal estimada del proyecto, y atendiendo a nuestros supuestos, tendría una duración total de 102 horas. Podemos observar, que en esta nueva consideración, se han reducido las horas de trabajo en el proyecto, esto se debe a 2 factores:
 >La reducción del poryecto a 2 aplicaciones sólamente (en la inicial, desarrollábamos 4 aplicaciones).
+
 >La  formación por parte de todos los integrantes del grupo en las distintas fases del PUD, durante los días que el proyecto ha estado parado debido a los distintos cambios en la orientación de desarrollo del proyecto.
 
 Además, en esta nueva planificación, hemos decidido no solapar iteraciones.
