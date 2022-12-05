@@ -2,7 +2,15 @@ La iteración corresponde con el desarrollo del CDU 5 (Acceder a ofertas) y con 
 Esta iteración trata de añadir la funcionalidad para que los peregrinos que utilicen la aplicación podrán visualizar las ofertas disponibles que les hayan propuesto los dueños de los negocios; así como obtener su información (qué se ofrece, cantidad de la misma, local asociado a ella, etc).
 
 # REQUISITOS (#02/12/22 --> Raúl y Yolanda)
+En el FR5 el usuario, en nuestro caso el peregrino, debe ser capaz de:
+* Visualizar lista ofertas recibidas.
+* Obtener todos los datos de una oferta concreta (descripción, nombre, local asociado).
 
+Por su parte, la aplicación servidor debe:
+ * Almacenar las ofertas creadas  
+ * Hacer llegar las ofertas a los clientes elegidos por los dueños de los negocios  .
+
+>Diagrama de requisitos y de casos de uso realizados en la versión 0.13 de PROYECTO.vpp de la [Rama iteración 5](https://github.com/yolandaayuso/ISO22-ISO2-B05/blob/iteracion5/PROYECTO_IT5.vpp).
 
 > **Issues**
 [issue54](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/54)
