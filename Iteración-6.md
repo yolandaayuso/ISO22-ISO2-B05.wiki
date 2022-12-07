@@ -19,8 +19,21 @@ Por otro lado, este FR6 en vista del servidor debería se capaz de:
 
 # ANÁLISIS 
 
-# DISEÑO 
 
+# DISEÑO (#07/12/22 --> Raúl y Yolanda)
+
+Hemos realizado dos diagramas de clase: uno para la app del peregrino y otro para la app del servidor
+
+Dividimos el de peregrino en tres paquetes, presentación_V6, dominio_V6, persistencia_V1.
+En este caso, este diagrama es modificado en presentación, donde se añaden las funcionalidades necesarias para satisfacer el FR6. Se añade, dentro de la interfaz IU_ManejoApp, la función "submmitSolicitarReservaOferta()", que permitirá, la reserva de  una oferta concreta.  
+Por otro lado, en domino se modifican las clases "Peregrino" y "ControlEnvioMensajes". Por su parte, en  la clase "Peregrino" se añade el método, "generarReserva", que como se puede decicir por su nombre, permitirá generar una reserva y almacenarla en la base de datos. Por último, en la clase "ControlEnvioMensajes" se añade las función "notificarSolicitudReserva", que se encargará de notificar al local afectado la realización de una reserva en su establecimiento.  
+
+
+Respecto al diseño de la app del servidor, se mantiene igual que la app del peregrino en la versión V6 (exceptuando, que ésta no contiene presentación).
+
+> **Issues**
+[issue66](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/66)
+[issue67](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/67)
 # IMPLEMENTACIÓN 
 
 # PRUEBAS
