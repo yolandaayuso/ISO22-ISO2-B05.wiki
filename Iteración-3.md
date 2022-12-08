@@ -58,7 +58,8 @@ Estas últimas 3 clases sólo se emplearán en la aplicación de los peregrinos.
 [issue40](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/40)
 [issue41](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/41)
 
-# PRUEBAS
+# PRUEBAS (#30/11/22 --> Enrique y Álvaro)
+**No realizado**
 
 
 
