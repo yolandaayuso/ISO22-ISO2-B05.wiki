@@ -66,5 +66,5 @@ La clase de IU_Usuario es necesaria sólo para la aplicación de peregrinos, deb
 [issue27](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/27)
 
 
-# PRUEBAS 
+# PRUEBAS (#24/11/22 --> Enrique y Álvaro)
 **No realizado**
