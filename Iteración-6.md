@@ -17,7 +17,16 @@ Por otro lado, este FR6 en vista del servidor debería se capaz de:
 [issue62](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/62)
 [issue63](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/63)
 
-# ANÁLISIS 
+# ANÁLISIS (#07/12/22 --> Enrique y Álvaro)
+
+Para afrontar esta fase en función del caso de uso utilizado en esta iteración, pensamos en diferentes clases de análisis en función de la app destino:
+
+App de los peregrinos: Se empleará una clase "boundary", para representar la interfaz que el usuario tendría al utilizar sistema; otra clase "control" que gestionará el envío de información que quiera manipularse; y una serie de clases "entity" que contendrán cada uno de los datos que quieren registrarse sobre las ofertas como su nombre, descripción, o local de origen (además de una clase específica que las guardará representando en sí una determinada oferta). Por otro lado, existirá a su vez unas clases "entity" destinadas a la representación de la reserva de una determinada oferta, junto a atributos tales como la hora y fecha seleccionada.
+
+App del servidor: En este caso, salvo por la clase "boundary" anterior, el resto de ellas están presentes. En adición, se incluye una clase "entity" con el objetivo de representar una base de datos para las reservas de ofertas manejadas en el propio servidor.
+
+[issue64](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/64)
+[issue65](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/65)
 
 
 # DISEÑO (#07/12/22 --> Raúl y Yolanda)
@@ -34,6 +43,25 @@ Respecto al diseño de la app del servidor, se mantiene igual que la app del per
 > **Issues**
 [issue66](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/66)
 [issue67](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/67)
-# IMPLEMENTACIÓN 
+
+# IMPLEMENTACIÓN (#08/12/22 --> Laura y Javier)
+
+**Clases y versiones utilizadas**
+* Usuario  (Versión 0.1.0)
+* Peregrino (Versión 0.6.0)
+* Agente  (Versión 0.1.0)
+* ControlEnvioMensajes (Versión 0.5.0)
+* Oferta  (Versión 0.1.0)
+* IU_ManejoApp (Versión 0.5.0)
+* IU_Peregrino (Versión 0.3.0)
+* IU_Usuario (Versión 0.1.0)
+
+Estas últimas 3 clases sólo serán usadas en la aplicación del peregrino.
+
+> **Issues**
+[issue68](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/68)
+[issue69](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/69)
+
+
 
 # PRUEBAS
