@@ -62,7 +62,6 @@ Respecto al diseño de la app del servidor, se añade a ControlEnvioMensajes el 
 
 Las clases IU_ManejoApp, IU_Usuario y IU_Peregrino son sólo para la aplicación de peregrino.
 
-# PRUEBAS
-
-No realizado
+# PRUEBAS (#28/11/22 --> Enrique y Álvaro)
+**No realizado**
 
