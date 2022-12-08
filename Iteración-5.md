@@ -46,5 +46,27 @@ Por otro lado, en domino se modifican las clases "Peregrino" y "ControlEnvioMens
 Respecto al diseño de la app del servidor, se mantiene igual que la app del peregrino en la versión V5 (exceptuando, que ésta no contiene presentación).
 
 > **Issues**
-[issue50](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/58)
-[issue51](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/59)
+[issue58](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/58)
+[issue59](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/59)
+
+# IMPLEMENTACIÓN (#08/12/22 --> Laura y Javier)
+
+**Clases y versiones utilizadas**
+* Usuario  (Versión 0.1.0)
+* Peregrino (Versión 0.5.0)
+* Agente  (Versión 0.1.0)
+* ControlEnvioMensajes (Versión 0.4.0)
+* Oferta  (Versión 0.1.0)
+* IU_ManejoApp (Versión 0.4.0)
+* IU_Peregrino (Versión 0.3.0)
+* IU_Usuario  (Versión 0.1.0)
+
+
+Estas últimas 3 clases sólo serán usadas en la aplicación del peregrino.
+
+> **Issues**
+[issue60](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/60)
+[issue61](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/61)
+
+# PRUEBAS (#08/12/22 --> Enrique y Álvaro)
+**No realizado**
