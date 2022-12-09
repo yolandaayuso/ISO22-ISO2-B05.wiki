@@ -235,3 +235,38 @@ Por todo esto, la entrega del próximo día 06/12/22 relativa a la disciplina de
 
 >Deben cumplirse los tiempos correspondientes a los issues de las iteraciones 5 y 6
 >En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
+
+
+
+# REUNIÓN 9: 09/12/2022
+> En ella teníamos como objetivo tratar los siguientes puntos: 
+>1. Comentar avance del proyecto.
+>2. Consultar dudas de la creacción de nuevas páginas en la wiki: autoevaluación y resolución problemas de testing.
+>3. Realización pull-requests.
+>4. Feedback con el cliente.
+>5. Decisión de hacer commits de testing para iteraciones 5 y 6.
+
+
+## -\>1. Comentar avance del proyecto.
+Tras finalizar todas las iteraciones , decidimos reunirnos para comentar los posibles imprevistos que hubieran surgido durante ellas. Se puso de manifiesto que no ha ocurrido ningún problema durante las iteraciones que quedaban por realizar hasta ahora
+
+
+## -\>2. Consultar dudas de la creacción de nuevas páginas en la wiki: autoevaluación y resolución problemas de testing.
+Llegando al punto final de nuestro proyecto, nos surgía la duda de qué paginas en la wiki faltaban por documentar. Tras la reunión con el cliente hoy, añadimos 2 nuevas secciones : [Autoevaluación](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/Autoevaluaci%C3%B3n) y [Resolución Problemas Testing](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/Resoluci%C3%B3n-Problemas-Testing)
+
+## -\>3. Realización pull-raclararequests.
+Al haberse desarrollado correctamente todas las iteraciones del proyecto , pensamos que había llegado el momento de conectar aquello que se tenía en la rama principal del repositorio con todo lo desarrollado en la iteración e iteración 6, para el crecimiento como consecuencia del proyecto.
+
+Esta operación, conocida comúnmente como <<*merge*>> materializaría lo anterior; obteniendo respectivamente, con la iteración 5 la versión 0.5.0, y la con la iteración 6 la versión 0.6.0. La realización de ello no causó ningún imprevisto y se ejecutó correctamente.
+
+
+## -\>4.  Feedback con el cliente.
+Llegados a este punto, y con la entrega al cliente en una semana, decidimos reunirnos con Ismael, para obtener el visto bueno acerca de todo aquello que habíamos venido desarrollado hasta el momento.
+Estuvo de acuerdo con todo lo que se le mostró y obtuvimos buenas sensaciones.
+
+## -\>5. Decisión de hacer commits de testing para iteraciones 5 y 6.
+De forma parecida a lo que ocurrió con el uso de la herramienta Mavena a la hora de realizar la implementación, decidimos que realizaríamos el testing únicamente en la iteración 5 y 6. Todo esto debido a que su desarrollo se produjo de forma paralela a la sesión de laboratorio en la que se nos fue explicado cómo realizar pruebas con JUnit.
+
+
+>Deben cumplirse los tiempos para la finalización del proyecto y en unos días, la liberación de las diferentes versiones acordadas en [plan de configuración](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLAN-DE-CONFIGURACI%C3%93N)
+>En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
