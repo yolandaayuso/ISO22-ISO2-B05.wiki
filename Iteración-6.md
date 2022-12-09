@@ -64,4 +64,9 @@ Estas últimas 3 clases sólo serán usadas en la aplicación del peregrino.
 
 
 # PRUEBAS (#08/12/22 --> Enrique y Álvaro)
-**No realizado**
+
+Realizado en [it6 testing](https://github.com/yolandaayuso/ISO22-ISO2-B05/blob/iteracion6/PILGRIMFY_Testing_it6.zip)
+
+> **Issues**
+[issue72](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/72)
+[issue73](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/73)
