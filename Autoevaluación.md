@@ -44,37 +44,44 @@ Para ello ha sido necesario, seguir el desarollo de cada iteración como un incr
 
 
 - COMMITS REALIZADOS
+
 ![image](https://user-images.githubusercontent.com/114437997/207016612-aa3cd2d2-17cd-4239-89fe-b03e478ef258.png)
 
 
 ## ANÁLISIS
 
 - [Issue: Realizar fase de análisis CDU6 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/64)
+
 - [Issue: Realizar fase de análisis CDU6 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/65)
 
   - DIAGRAMA ANÁLISIS APP PEREGRINOS
 
 ![image](https://user-images.githubusercontent.com/114437997/207017633-b34d7f60-0abf-40bd-ae93-0a5c3827d887.png)
+
 ![image](https://user-images.githubusercontent.com/114437997/207017685-87ded4f6-e834-4484-aac4-6ffff89174b9.png)
 
  - DIAGRAMA ANÁLISIS APP SERVIDOR
 
 ![image](https://user-images.githubusercontent.com/114437997/207017708-6e3f7893-1267-4e59-ba08-c9452c30b7ef.png)
+
 ![image](https://user-images.githubusercontent.com/114437997/207017729-b1fa6a32-d4d4-40c0-92b5-550e9479cb55.png)
 
 
 - COMMITS REALIZADOS
+
 ![image](https://user-images.githubusercontent.com/114437997/207017003-3ff4dd76-ebae-4a5f-9d74-3ea234b6722a.png)
 
 
 ## DISEÑO
 
 - [Issue: Realizar fase de diseño CDU6 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/66)
+
 - [Issue: Realizar fase de diseño CDU6 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/67)
 
   - DIAGRAMA DISEÑO APP PEREGRINOS
 
 ![image](https://user-images.githubusercontent.com/114437997/207020148-51c3ef81-7dec-4305-929e-9f596df11882.png)
+
 ![image](https://user-images.githubusercontent.com/114437997/207020187-9c244d11-3687-416a-b38c-62da773b6303.png)
 
  - DIAGRAMA DISEÑO APP SERVIDOR
@@ -85,34 +92,48 @@ Para ello ha sido necesario, seguir el desarollo de cada iteración como un incr
 
 
 - COMMITS REALIZADOS
+
 ![image](https://user-images.githubusercontent.com/114437997/207019190-5fd00d65-115a-414f-8589-7d6ffe9ab15b.png)
 
 
 ## IMPLEMENTACIÓN
 
+- [Issue: Realizar fase de implementación CDU6 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/68)
+
+- [Issue: Realizar fase de implementación CDU6 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/69)
+
 
 Para la implementación, se puede observar. cómo al estar en la iteración 6, según lo definido en [plan de configuración](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLAN-DE-CONFIGURACI%C3%93N), conseguimos con la herramienta Maven, la versión 0.6.0 de nuestro proyecto.
 
-Ésto puede verse en el pom generado:
+Ésto puede observarse en el pom generado:
 
 ![image](https://user-images.githubusercontent.com/114437997/207021734-8cbb2530-5274-4ebe-b85e-ef691d6e0c01.png)
 
 Además, se puede ver detalladamente las clases generadas en : 
+
 - [implementación CDU6 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/main/PILGRIMFY/it6_peregrinos)
 
 - [implementación CDU6 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/tree/main/PILGRIMFY/it6_servidor)
 
 - COMMITS REALIZADOS
+
 ![image](https://user-images.githubusercontent.com/114437997/207020664-cc73c2fc-64eb-4039-a8db-002903bb28a1.png)
 
 
 ## TESTING
 
+- [Issue: Realizar fase de testing CDU6 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/72)
+
+- [Issue: Realizar fase de testing CDU6 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/73)
+
+
 [TESTING IT6](https://github.com/yolandaayuso/ISO22-ISO2-B05/blob/main/PILGRIMFY_Testing_it6.zip)
 
 
 - COMMITS REALIZADOS
+
 ![image](https://user-images.githubusercontent.com/114437997/207022780-babc32b2-d549-4017-a785-d01004998b08.png)
+
 
   - Cómo se detallada en la [reunión 9](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/DIARIO-DE-GRUPO), la fase de testing se hizo un día despúes de lo planificado, por falta de conocimientos.
 
@@ -127,6 +148,8 @@ Según se especifíca en [reunión 9](https://github.com/yolandaayuso/ISO22-ISO2
 _**ACLARACIÓN:**_: Al realizar en cada iteración los correspondientes pull request, hemos ido cambiando nombres de los archivos en cada rama, para evitar conflictos y dependencias a la hora de realizarlos.
 
 Se puede observar esta aclaración, por ejemplo, en este commit:
+
+![image](https://user-images.githubusercontent.com/114437997/207024289-72e0d4d4-653c-4c79-b527-de0ad2cd9e25.png)
 
 
 
