@@ -53,6 +53,7 @@ Por tanto contaremos con:
 
 # 3. LANZAMIENTOS 
 Según lo planificado tendríamos los lanzamientos tal que: 
+
 •	ReleaseAlpha (Liberación Alpha): La fase Alfa del ciclo de lanzamiento es la primera fase para comenzar las pruebas de software. Las versiones Alfa pueden contener potencialmente problemas de estabilidad y no están disponibles para los clientes. Tras acabar la iteración final, en la que se integran los diferentes componentes que conformarán el proyecto final, el día 9,lanzaremos la versión Alpha el 12 de diciembre de 2022 y en caso de que se detecte algún error, crearemos pruebas Alpha para solucionarlos y se fusionará las pruebas Alpha con la versión Alpha. 
  
 •	ReleaseBeta (Liberación Beta): La fase Beta del ciclo de lanzamiento es una fase secundaria para comenzar las pruebas de software después de que todas las características del código estén completas y después de que los errores encontrados durante el lanzamiento Alfa hayan sido corregidos 
