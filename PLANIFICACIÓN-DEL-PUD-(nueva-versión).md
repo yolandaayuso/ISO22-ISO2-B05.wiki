@@ -133,9 +133,10 @@ Según la planificación temporal estimada del proyecto, y atendiendo a nuestros
 
 Además, en esta nueva planificación, hemos decidido no solapar iteraciones.
 Las horas de trabajo de cada equipo, quedarían distribuidas de la siguiente manera:
-  - EQUIPO 1: 42 horas
-  - EQUIPO 2: 30 horas
-  - EQUIPO 3: 30 horas
+
+  _ - EQUIPO 1: 42 horas_
+   _- EQUIPO 2: 30 horas_
+   _- EQUIPO 3: 30 horas_
 
 - COSTE DEL PROYECTO 
 
