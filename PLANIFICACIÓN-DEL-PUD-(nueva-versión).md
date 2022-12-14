@@ -120,7 +120,7 @@ Por tanto, concluimos que el coste del proyecto final será de 6.270 euros
 ![image](https://user-images.githubusercontent.com/114437997/207011069-5102820f-164c-42e5-b5f4-bfb683492097.png)
 
 
-###CONCLUSIONES 
+### CONCLUSIONES 
 - TIEMPO DEL PROYECTO
 En esta nueva planificación, comenzamos nuestras iteraciones el día 22 de noviembre de 2022, iniciándo con la It 1.
 Según lo estimado, y considerando que no hay ningún imprevisto, acabaríamos las iteraciones el día 8 de diciembre de 2022.
