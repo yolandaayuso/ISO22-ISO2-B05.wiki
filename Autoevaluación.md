@@ -73,7 +73,7 @@ Tras clarificar dichos conceptos, concluímos que en cada .vpp la phase quedarí
 
 ![image](https://user-images.githubusercontent.com/114437997/207017708-6e3f7893-1267-4e59-ba08-c9452c30b7ef.png)
 
-![image](https://user-images.githubusercontent.com/114437997/207017729-b1fa6a32-d4d4-40c0-92b5-550e9479cb55.png)
+![image](https://user-images.githubusercontent.com/114437997/208316239-9dd75261-5a70-449e-ba61-d667f6c0dd01.png)
 
 
 - COMMITS REALIZADOS
