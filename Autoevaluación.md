@@ -1,3 +1,8 @@
+
+![Captura de pantalla 2022-12-18 205725](https://user-images.githubusercontent.com/114253298/208316666-e9526eb8-a7b7-4438-98e9-dfdc25bcbed0.png)
+En la imagen de arriba puede verse una tabla explicativa de la distribución de componentes que han sido utilizados en el desarrollo del proyecto. Representa las ideas surgidas a partir de la planificación inicial, es decir, generar un componente por iteración que incluya todas las clases necesarias en ella.
+Sin embargo y a pesar de que esta podría ser una posible solución, a día de hoy hemos llegado a la conclusión de que una práctica más eficiente hubiera sido la creación de un componente por clase. De esa manera, eliminaríamos el problema que provoca la importación de uno de ellos no necesitando la utilización de todas las clases que comprende (y su versionado sería más preciso).
+
 # Como Grupo
 
 ## Ejemplo de traza de una iteración
