@@ -33,13 +33,13 @@ Tras clarificar dichos conceptos, concluímos que en cada .vpp la phase quedarí
 
 - [Issue: Realizar fase de requisitos CDU6 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/63)
 
-  - DIAGRAMA REQUISITOS APP PEREGRINOS Y SERVIDOR
+- DIAGRAMA REQUISITOS APP PEREGRINOS Y SERVIDOR
 
 ![image](https://user-images.githubusercontent.com/114437997/207012683-0bf3fc35-5589-40c4-a524-43c5c6b76e2b.png)
 
 ![image](https://user-images.githubusercontent.com/114437997/207014106-bf03be92-bec7-4399-b2c5-8efe029ff953.png)
 
-  - DIAGRAMA DE CASOS DE USO  APP PEREGRINOS
+- DIAGRAMA DE CASOS DE USO  APP PEREGRINOS
 
 ![image](https://user-images.githubusercontent.com/114437997/207014535-578e94e8-5c2e-44ac-9b78-e523747975d3.png)
 
@@ -63,13 +63,13 @@ Tras clarificar dichos conceptos, concluímos que en cada .vpp la phase quedarí
 
 - [Issue: Realizar fase de análisis CDU6 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/65)
 
-  - DIAGRAMA ANÁLISIS APP PEREGRINOS
+- DIAGRAMA ANÁLISIS APP PEREGRINOS
 
 ![image](https://user-images.githubusercontent.com/114437997/207017633-b34d7f60-0abf-40bd-ae93-0a5c3827d887.png)
 
 ![image](https://user-images.githubusercontent.com/114437997/207017685-87ded4f6-e834-4484-aac4-6ffff89174b9.png)
 
- - DIAGRAMA ANÁLISIS APP SERVIDOR
+- DIAGRAMA ANÁLISIS APP SERVIDOR
 
 ![image](https://user-images.githubusercontent.com/114437997/207017708-6e3f7893-1267-4e59-ba08-c9452c30b7ef.png)
 
@@ -87,13 +87,13 @@ Tras clarificar dichos conceptos, concluímos que en cada .vpp la phase quedarí
 
 - [Issue: Realizar fase de diseño CDU6 app servidor](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/67)
 
-  - DIAGRAMA DISEÑO APP PEREGRINOS
+- DIAGRAMA DISEÑO APP PEREGRINOS
 
 ![image](https://user-images.githubusercontent.com/114437997/207020148-51c3ef81-7dec-4305-929e-9f596df11882.png)
 
 ![image](https://user-images.githubusercontent.com/114437997/207020187-9c244d11-3687-416a-b38c-62da773b6303.png)
 
- - DIAGRAMA DISEÑO APP SERVIDOR
+- DIAGRAMA DISEÑO APP SERVIDOR
 
 ![image](https://user-images.githubusercontent.com/114437997/207020228-5e7db11e-f909-43d1-a6ab-d5f960a320ee.png)
 
