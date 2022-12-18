@@ -18,6 +18,15 @@ Para ello ha sido necesario, seguir el desarollo de cada iteración como un incr
 
 - Se puede observar que todos los issues han sido cerrados y asignados al equipo correspondiente de cada fase.Estando estos equipos definidos en:[sección equipos](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/Iteraci%C3%B3n-0-:-Planificaci%C3%B3n-del-PUD)
 
+
+_**ERRORES DETECTADOS Y MODIFICADOS TRAS LA REUNIÓN CON ISMAEL EL 16/12/2022:**_: Llegados a este punto, con la trazabilidad realizada, tras mostrárselo al cliente (Ismael), y revisar los conceptos teóricos de la asignatura, concluímos el grupo, que no habíamos entendido correctamente el concepto Phase al realizar cada fase del PUD en cada iteración.
+Tras clarificar dichos conceptos, concluímos que en cada .vpp la phase quedaría definida tal que: 
+- Phase Inception: iteración 1, ya que es el comeinzo y es la línea base.
+- Phase Elaboration: correspondería a la iteración 2, 3 y 4.
+- Phase Construction: iteración 5 y 6
+- Phase Transition: quedaría satisfecha con la iteración final, ya que en esta fase se obtiene ya el sistema completamente funcional.
+
+
 ## REQUISITOS
 
 - [Issue: Realizar fase de requisitos CDU6 app peregrinos](https://github.com/yolandaayuso/ISO22-ISO2-B05/issues/62)
@@ -136,6 +145,8 @@ Además, se puede ver detalladamente las clases generadas en :
 
 
   - Cómo se detallada en la [reunión 9](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/DIARIO-DE-GRUPO), la fase de testing se hizo un día despúes de lo planificado, por falta de conocimientos.
+
+
 
 
 ## PULL REQUEST ITERACIÓN 6
