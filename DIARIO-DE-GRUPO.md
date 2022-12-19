@@ -270,3 +270,14 @@ De forma parecida a lo que ocurrió con el uso de la herramienta Mavena a la hor
 
 >Deben cumplirse los tiempos para la finalización del proyecto y en unos días, la liberación de las diferentes versiones acordadas en [plan de configuración](https://github.com/yolandaayuso/ISO22-ISO2-B05/wiki/PLAN-DE-CONFIGURACI%C3%93N)
 >En la reunión asistieron todos los participantes y no hubo ningún imprevisto.
+
+# REUNIÓN 10: 16/12/2022
+> En ella teníamos como objetivo mostrarle el avance del proyecto al cliente para recibir su opinión al respecto.
+
+Durante el  tiempo en que estuvimos reunidos con él, fuimos conscientes de dos aspectos que podíamos mejorar para que de igual forma evolucionase el resultado de nuestra entrega. 
+
+Por un lado, un descuido había provocado que a la hora de crear diagramas (tanto de requisitos, de clases de análisis o de clases de diseño), estos fueran clasificados en fases erróneas teniendo en cuenta la iteración a la que pertenecían. En un principio, todo artefacto generado en la disciplina de requisitos era introducido en la fase de Inicio; mientras que aquellos nacidos de la disciplina de análisis o diseño en la fase de elaboración. Finalmente corregimos el fallo y englobamos nuestra iteración inicial en la fase de Inicio, las 4 siguientes iteraciones (de a 1 a la 4) en Elaboración, las últimas 2 numeradas (de la 5 a la 6) en Construcción) y la iteración final del proyecto en la fase de Transición.
+
+Por otro lado, fuimos aconsejados por el cliente para que mostráramos en la documentación (páginas de la Wiki) de forma entendible para personal no especialista los componentes (junto con sus dependencias, versiones y clases que albergan) que se habían ido empleando en la construcción del trabajo. De esa forma, se decidió la inserción de una tabla aclarativa con dichos detalles.
+
+**Como consecuencia de estas modificaciones se decidió aplazar unos días el lanzamiento de la versión comercializable del producto hasta el ** 
