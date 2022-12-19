@@ -280,4 +280,4 @@ Por un lado, un descuido había provocado que a la hora de crear diagramas (tant
 
 Por otro lado, fuimos aconsejados por el cliente para que mostráramos en la documentación (páginas de la Wiki) de forma entendible para personal no especialista los componentes (junto con sus dependencias, versiones y clases que albergan) que se habían ido empleando en la construcción del trabajo. De esa forma, se decidió la inserción de una tabla aclarativa con dichos detalles.
 
-**Como consecuencia de estas modificaciones se decidió aplazar unos días el lanzamiento de la versión comercializable del producto hasta el ** 
+**Como consecuencia de estas modificaciones se decidió aplazar (desde el 16/12/2022) unos días el lanzamiento de la versión comercializable del producto hasta el lunes 19 de diciembre del 2021. ** 
