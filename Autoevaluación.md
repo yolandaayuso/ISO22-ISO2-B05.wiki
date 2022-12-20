@@ -198,6 +198,14 @@ Durante el desarrollo del proyecto de laboratorio, he comprendido la gran import
 Por otro lado, eliminé el rechazo a informarme sobre el manejo de herramientas como GitHub o Maven por miedo a perder demasiado tiempo aprendiendo a usarlas en comparación con el beneficio transferible al proyecto después de hacerlo. Sin embargo, a estas alturas puedo confirmar que merece la pena y que no concibo realizar un trabajo como este sin ellas.
 ....
 
+## Laura Fernández
+
+### Nota individual
+Considerando mi aportación en el trabajo y colaboración con el equipo, me asignaría una nota de un 7/8 sobre 10.
+
+### Qué he aprendido o cómo he mejorado como Ingeniero/a Software
+He aprendido a realizar un proyecto con una planificación como la de un trabajo de Ingeniero Software, al uso mas exhaustivo de Github y de Maven, y a realizar pruebas de un proyecto para analizar sus resultados.
+
 
 # Evaluación de la Asignatura
 
