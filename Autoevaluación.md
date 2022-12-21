@@ -214,6 +214,13 @@ Teniendo en cuenta lo trabajado en este proyecto, tanto individualmente como coo
 ### Qué he aprendido o cómo he mejorado como Ingeniero/a Software
 Gracias a este proyecto, he aprendido mucho sobre como poder llegar a ser el día de mañana un mejor Ingeniero Software, tanto por los conocimientos aprendidos en teoría, como por los conocimientos aplicados en práctica. Tengo que destacar que en este proyecto, he mejorado bastante como trabajar conjuntamente con mis compañeros, y esto es muy positivo ya que el día de mañana, lo más probable, tendré que trabajar cooperativamente, y a la hora de hacer grandes proyectos, es clave la química entre compañeros.
 
+## Javier González García
+### Nota individual
+Con respecto a mi trabajo en este proyecto me pondría un 6 o un 7, he aprendido a trabajar en equipo con mis compañeros y cómo seguir una metodología de trabajo
+
+### Qué he aprendido o cómo he mejorado como Ingeniero/a Software
+A manejar mejor git y github y cómo funciona el proceso de desarrollo de un producto software
+
 # Evaluación de la Asignatura
 
 
