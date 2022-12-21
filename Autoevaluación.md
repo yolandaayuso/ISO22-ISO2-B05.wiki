@@ -209,8 +209,10 @@ He aprendido a realizar un proyecto con una planificación como la de un trabajo
 
 ## Álvaro García Caballero
 ### Nota individual
+Teniendo en cuenta lo trabajado en este proyecto, tanto individualmente como cooperativamente con mis compañeros, y también lo aprendido sobre esta asignatura para poder realizar el proyecto de una manera más correcta, a la hora de ponerme una nota, sería alrededor de un 7 o un 8.
 
 ### Qué he aprendido o cómo he mejorado como Ingeniero/a Software
+Gracias a este proyecto, 
 
 # Evaluación de la Asignatura
 
