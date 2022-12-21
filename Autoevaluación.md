@@ -207,6 +207,11 @@ Considerando mi aportación en el trabajo y colaboración con el equipo, me asig
 He aprendido a realizar un proyecto con una planificación como la de un trabajo de Ingeniero Software, al uso mas exhaustivo de Github y de Maven, y a realizar pruebas de un proyecto para analizar sus resultados.
 
 
+## Álvaro García Caballero
+### Nota individual
+
+### Qué he aprendido o cómo he mejorado como Ingeniero/a Software
+
 # Evaluación de la Asignatura
 
 
