@@ -181,14 +181,14 @@ Se puede observar esta aclaración, por ejemplo, en este commit:
 # Individual
 ## Yolanda Ayuso Agúndez
 ### Nota individual
-Teniendo en cuenta el tiempo que he invertido en este proyecto, la gestión como represenante de grupo, el esfuerzo de coordinar para que el plan temporal se fuera siguiendo y los conocimientos que he aportado, consideraría que mi calificación debería ser de mínimo un 9.
+Teniendo en cuenta el tiempo que he invertido en este proyecto, la gestión como representante de grupo, el esfuerzo de coordinar para que el plan temporal se fuera siguiendo y los conocimientos que he aportado, consideraría que mi calificación debería ser de mínimo un 9.
 
 ### Qué he aprendido o cómo he mejorado como Ingeniero/a Software
-Antes de comenzar el proyecto, no era consciente realmente de la importancia que tiene un Ingienero Software. He aprendido, que al igual que la implementación, también son importantes otras fases del plan unificado de desarrollo, y que lllegados a este punto, considero vitales en todo proyecto.
+Antes de comenzar el proyecto, no era consciente realmente de la importancia que tiene un Ingeniero Software. He aprendido, que al igual que la implementación, también son importantes otras fases del plan unificado de desarrollo, y que llegados a este punto, considero vitales en todo proyecto.
 Además, he aprendido a gestionar y coordinar todo un grupo, en cuanto a la planificación y gestión de tiempo.
 Gracias a este trabajo, me he dado cuenta, que una planificación es primordial para todo desarrollo de proyecto, ya que ayudará a seguir un orden y a cumplir con lo requerido.
 Por último, a final del proyecto, llegué a ser consciente de la importancia de los componentes, en cuanto al ahorro de tiempo y dinero que ello supondría en una empresa.
-En conclusión, mi valoración al desarrollo de esta práctica es muy postiva ya que aporta gran cantidad de conocimientos y una visión totalmente diferente de la imagen de un ingeniero informático.
+En conclusión, mi valoración al desarrollo de esta práctica es muy positiva ya que aporta gran cantidad de conocimientos y una visión totalmente diferente de la imagen de un ingeniero informático.
 
 ## Enrique Albalate Prieto
 ### Nota individual
@@ -222,6 +222,15 @@ Con respecto a mi trabajo en este proyecto me pondría un 6 o un 7, he aprendido
 
 ### Qué he aprendido o cómo he mejorado como Ingeniero/a Software
 A manejar mejor git y github y cómo funciona el proceso de desarrollo de un producto software
+
+## Raúl Gonzáles Velázquez 
+### Nota individual
+Considerando mi implicación en este proyecto y el tiempo invertido, consideraría una calificación sobre un máximo sobre 10, de un 8/9.
+
+### Qué he aprendido o cómo he mejorado como Ingeniero/a Software
+La realización de este proyecto me ha servido para en primer lugar aprender a trabajar en equipo, y mejorar mi coordinación con mis compañeros. 
+Por otro lado, como Ingeniero Software he valorado los conceptos teóricos, ya que son más útiles de lo que me pensaba a la hora de la practica. También, me ha servido para valorar la importancia de una buena planificación, y de un buen desarrollo desde el minuto 1, sabiendo rectificar los fallos que pudieran aparecer, ya que un buen trabajo junto a una buena realización tanto personal como colectiva, da lugar a un buen proyecto, con buenas sensaciones y satisfacción de realizar un trabajo bien, o al menos, lo mejor que hemos podido. 
+
 
 # Evaluación de la Asignatura
 
