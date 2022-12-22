@@ -10,10 +10,9 @@
 - Javier González 
 - Laura Fernandez.
 
-## Enlace al ejercicio teórico 1 (ES OBLIGATORIO HABERLO SUBIDO AL MOODE todo junto en un zip)
-### Participantes en el desarrollo del ejercicio teórico
+## Enlace al ejercicio teórico 1 
 
-### Participantes en el desarrollo de la prácticas 
+## Enlace al repositorio práctico ejercicio 1
 
 # Problema 2
 
@@ -30,7 +29,7 @@
 ## Enlace al ejercicio teórico 2
 [enlace repositorio 2](https://github.com/yolandaayuso/ISO2-2022-B05-2/wiki/RESOLUCI%C3%93N-PROBLEMA-2)
 
-## Enlace al repositorio ejercicio 2
+## Enlace al repositorio práctico ejercicio 2
 
 [Enlace al repositorio 2](https://github.com/yolandaayuso/ISO2-2022-B05-2.git)
 
@@ -50,6 +49,6 @@
 
 [Enlace repositorio 3](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/wiki/TESTING:-PARTE-PR%C3%81CTICA)
 
-## Enlace al repostiorio ejercicio 3
+## Enlace al repostiorio práctico ejercicio 3
 [Enlace repositorio 3](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3)
 
