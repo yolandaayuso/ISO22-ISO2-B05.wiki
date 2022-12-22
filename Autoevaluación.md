@@ -3,7 +3,8 @@
 En la imagen de arriba puede verse una tabla explicativa de la distribución de componentes que han sido utilizados en el desarrollo del proyecto. Representa las ideas surgidas a partir de la planificación inicial, es decir, generar un componente por iteración que incluya todas las clases necesarias en ella.
 Sin embargo y a pesar de que esta podría ser una posible solución, a día de hoy hemos llegado a la conclusión de que una práctica más eficiente hubiera sido la creación de un componente por clase. De esa manera, eliminaríamos el problema que provoca la importación de uno de ellos no necesitando la utilización de todas las clases que comprende (y su versionado sería más preciso).
 
-# Como Grupo
+
+
 
 ## Ejemplo de traza de una iteración
 
@@ -175,18 +176,19 @@ Se puede observar esta aclaración, por ejemplo, en este commit:
 
 
 
-
-
-
-
-
+# Como Grupo
 
 # Individual
-## Ayuso
+## Yolanda Ayuso Agúndez
 ### Nota individual
+Teniendo en cuenta el tiempo que he invertido en este proyecto, la gestión como represenante de grupo, el esfuerzo de coordinar para que el plan temporal se fuera siguiendo y los conocimientos que he aportado, consideraría que mi calificación debería ser de mínimo un 9.
 
 ### Qué he aprendido o cómo he mejorado como Ingeniero/a Software
-
+Antes de comenzar el proyecto, no era consciente realmente de la importancia que tiene un Ingienero Software. He aprendido, que al igual que la implementación, también son importantes otras fases del plan unificado de desarrollo, y que lllegados a este punto, considero vitales en todo proyecto.
+Además, he aprendido a gestionar y coordinar todo un grupo, en cuanto a la planificación y gestión de tiempo.
+Gracias a este trabajo, me he dado cuenta, que una planificación es primordial para todo desarrollo de proyecto, ya que ayudará a seguir un orden y a cumplir con lo requerido.
+Por último, a final del proyecto, llegué a ser consciente de la importancia de los componentes, en cuanto al ahorro de tiempo y dinero que ello supondría en una empresa.
+En conclusión, mi valoración al desarrollo de esta práctica es muy postiva ya que aporta gran cantidad de conocimientos y una visión totalmente diferente de la imagen de un ingeniero informático.
 
 ## Enrique Albalate Prieto
 ### Nota individual
