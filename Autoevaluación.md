@@ -178,6 +178,9 @@ Se puede observar esta aclaración, por ejemplo, en este commit:
 
 # Como Grupo
 
+Llegados a este punto, y tras valorar la visión global del trabajo realizado como equipo, consideramos que ha sido realizado con éxito, ya que nunca ha surgido ningún conflicto entre integrantes.
+Ello ha conllevado a aumentar la confianza y comprensión mutua entre nosotros.
+
 # Individual
 ## Yolanda Ayuso Agúndez
 ### Nota individual
@@ -234,5 +237,6 @@ Por otro lado, como Ingeniero Software he valorado los conceptos teóricos, ya q
 
 # Evaluación de la Asignatura
 
-
+Consideramos que tras los meses cursados en la asignatura, nos hemos dado cuenta de que la teoría explicada a lo largo del curso, es necesaria para poder realizar con éxito cualquier proyecto como ingeniero software.
+También nos hemos dado cuenta que los conocimientos adquiridos durante estos meses, nos ayudarán en gran medida en nuestro futuro, respecto al trabajo colaborativo y una mejor planificación.
  
