@@ -11,9 +11,9 @@
 - Laura Fernandez.
 
 ## Enlace al ejercicio teórico 1 
- [Enlace al repositorio 1] (https://github.com/JavierG2001/ISO2-2022-B05-Testing-P1/wiki/TRABAJO-TE%C3%93RICO-2--PROBLEMA-1)
+ [Enlace al repositorio 1](https://github.com/JavierG2001/ISO2-2022-B05-Testing-P1/wiki/TRABAJO-TE%C3%93RICO-2--PROBLEMA-1)
 ## Enlace al repositorio práctico ejercicio 1
- [Enlace al repositorio 1] (https://github.com/JavierG2001/ISO2-2022-B05-Testing-P1)
+ [Enlace al repositorio 1](https://github.com/JavierG2001/ISO2-2022-B05-Testing-P1)
 
 # Problema 2
 
